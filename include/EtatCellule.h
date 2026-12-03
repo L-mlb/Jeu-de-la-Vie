@@ -6,4 +6,4 @@ namespace Cellule_Jeu {
             virtual bool estVivante() = 0;
             virtual ~EtatCellule() = default;
     };  
-}// fin du namespace Cellule_Jeu
+}

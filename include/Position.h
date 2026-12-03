@@ -12,4 +12,4 @@ namespace Position_Cellule {
             void setLigne(int ligne);
             void setColonne(int colonne);
     };
-} // fin du namespace Position_Cellule
+} 

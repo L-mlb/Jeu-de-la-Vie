@@ -7,4 +7,4 @@ namespace Cellule_Jeu {
         public:
             bool estVivante() override;
     };
-}// fin du namespace Cellule_Jeu
+}

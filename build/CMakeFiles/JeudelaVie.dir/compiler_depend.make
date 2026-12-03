@@ -6,7 +6,15 @@ CMakeFiles/JeudelaVie.dir/src/main.cpp.o: /mnt/c/Users/malob/Documents/CESI/Jeud
   /mnt/c/Users/malob/Documents/CESI/JeudelaVie/include/EtatCellule.h \
   /mnt/c/Users/malob/Documents/CESI/JeudelaVie/include/EtatMort.h \
   /mnt/c/Users/malob/Documents/CESI/JeudelaVie/include/EtatVivant.h \
+  /mnt/c/Users/malob/Documents/CESI/JeudelaVie/include/GestionGrille.h \
+  /mnt/c/Users/malob/Documents/CESI/JeudelaVie/include/Grille.h \
+  /mnt/c/Users/malob/Documents/CESI/JeudelaVie/include/JeuDeLaVie.h \
+  /mnt/c/Users/malob/Documents/CESI/JeudelaVie/include/Normale.h \
   /mnt/c/Users/malob/Documents/CESI/JeudelaVie/include/Position.h \
+  /mnt/c/Users/malob/Documents/CESI/JeudelaVie/include/RegleConway.h \
+  /mnt/c/Users/malob/Documents/CESI/JeudelaVie/include/Regles.h \
+  /mnt/c/Users/malob/Documents/CESI/JeudelaVie/include/Torique.h \
+  /mnt/c/Users/malob/Documents/CESI/JeudelaVie/include/Voisins.h \
   /usr/include/alloca.h \
   /usr/include/asm-generic/bitsperlong.h \
   /usr/include/asm-generic/errno-base.h \
@@ -58,12 +66,15 @@ CMakeFiles/JeudelaVie.dir/src/main.cpp.o: /mnt/c/Users/malob/Documents/CESI/Jeud
   /usr/include/c++/15/bits/requires_hosted.h \
   /usr/include/c++/15/bits/std_abs.h \
   /usr/include/c++/15/bits/stl_algobase.h \
+  /usr/include/c++/15/bits/stl_bvector.h \
   /usr/include/c++/15/bits/stl_construct.h \
   /usr/include/c++/15/bits/stl_function.h \
   /usr/include/c++/15/bits/stl_iterator.h \
   /usr/include/c++/15/bits/stl_iterator_base_funcs.h \
   /usr/include/c++/15/bits/stl_iterator_base_types.h \
   /usr/include/c++/15/bits/stl_pair.h \
+  /usr/include/c++/15/bits/stl_uninitialized.h \
+  /usr/include/c++/15/bits/stl_vector.h \
   /usr/include/c++/15/bits/streambuf.tcc \
   /usr/include/c++/15/bits/streambuf_iterator.h \
   /usr/include/c++/15/bits/string_view.tcc \
@@ -71,6 +82,7 @@ CMakeFiles/JeudelaVie.dir/src/main.cpp.o: /mnt/c/Users/malob/Documents/CESI/Jeud
   /usr/include/c++/15/bits/uses_allocator.h \
   /usr/include/c++/15/bits/uses_allocator_args.h \
   /usr/include/c++/15/bits/utility.h \
+  /usr/include/c++/15/bits/vector.tcc \
   /usr/include/c++/15/bits/version.h \
   /usr/include/c++/15/cctype \
   /usr/include/c++/15/cerrno \
@@ -105,6 +117,7 @@ CMakeFiles/JeudelaVie.dir/src/main.cpp.o: /mnt/c/Users/malob/Documents/CESI/Jeud
   /usr/include/c++/15/tuple \
   /usr/include/c++/15/type_traits \
   /usr/include/c++/15/typeinfo \
+  /usr/include/c++/15/vector \
   /usr/include/ctype.h \
   /usr/include/endian.h \
   /usr/include/errno.h \
@@ -263,8 +276,6 @@ CMakeFiles/JeudelaVie.dir/src/main.cpp.o:
 
 /usr/include/x86_64-linux-gnu/c++/15/bits/c++config.h:
 
-/usr/include/x86_64-linux-gnu/c++/15/bits/c++allocator.h:
-
 /usr/include/x86_64-linux-gnu/c++/15/bits/atomic_word.h:
 
 /usr/include/x86_64-linux-gnu/bits/wordsize.h:
@@ -283,8 +294,6 @@ CMakeFiles/JeudelaVie.dir/src/main.cpp.o:
 
 /usr/include/x86_64-linux-gnu/bits/types/struct_FILE.h:
 
-/usr/include/x86_64-linux-gnu/bits/types/sigset_t.h:
-
 /usr/include/x86_64-linux-gnu/bits/types/mbstate_t.h:
 
 /usr/include/x86_64-linux-gnu/bits/wctype-wchar.h:
@@ -302,8 +311,6 @@ CMakeFiles/JeudelaVie.dir/src/main.cpp.o:
 /usr/include/x86_64-linux-gnu/bits/types/clock_t.h:
 
 /usr/include/x86_64-linux-gnu/bits/types/__mbstate_t.h:
-
-/usr/include/x86_64-linux-gnu/bits/types/__fpos_t.h:
 
 /usr/include/x86_64-linux-gnu/bits/timesize.h:
 
@@ -359,17 +366,21 @@ CMakeFiles/JeudelaVie.dir/src/main.cpp.o:
 
 /usr/include/x86_64-linux-gnu/asm/types.h:
 
-/usr/include/features.h:
+/usr/include/time.h:
 
-/usr/include/asm-generic/bitsperlong.h:
+/usr/include/stdlib.h:
 
-/usr/lib/x86_64-linux-gnu/libm.so.6:
+/usr/include/stdio.h:
 
-/usr/include/c++/15/debug/assertions.h:
+/usr/lib/gcc/x86_64-linux-gnu/15/crtbeginS.o:
 
-/usr/include/c++/15/bits/std_abs.h:
+/usr/include/sched.h:
 
-/usr/include/c++/15/typeinfo:
+/usr/include/x86_64-linux-gnu/bits/pthreadtypes-arch.h:
+
+/usr/include/x86_64-linux-gnu/asm/bitsperlong.h:
+
+/usr/include/locale.h:
 
 /usr/include/c++/15/bits/ostream.tcc:
 
@@ -389,117 +400,17 @@ CMakeFiles/JeudelaVie.dir/src/main.cpp.o:
 
 /usr/include/c++/15/bits/stringfwd.h:
 
-/usr/include/c++/15/cwctype:
-
 /usr/include/c++/15/bits/localefwd.h:
 
 /usr/include/c++/15/bits/functexcept.h:
 
-/usr/include/x86_64-linux-gnu/bits/types/struct_timeval.h:
+/usr/include/wchar.h:
 
-/usr/include/x86_64-linux-gnu/asm/errno.h:
+/usr/include/c++/15/bits/ios_base.h:
 
 /usr/include/c++/15/bits/alloc_traits.h:
 
-/usr/include/c++/15/type_traits:
-
-/usr/include/c++/15/bits/refwrap.h:
-
-/lib64/ld-linux-x86-64.so.2:
-
-/usr/include/x86_64-linux-gnu/bits/types/time_t.h:
-
-/usr/include/c++/15/bits/nested_exception.h:
-
-/usr/include/x86_64-linux-gnu/bits/waitstatus.h:
-
-/usr/include/c++/15/bits/memory_resource.h:
-
-/mnt/c/Users/malob/Documents/CESI/JeudelaVie/src/main.cpp:
-
-/usr/include/c++/15/bits/memoryfwd.h:
-
-/usr/include/asm-generic/int-ll64.h:
-
-/mnt/c/Users/malob/Documents/CESI/JeudelaVie/include/EtatVivant.h:
-
-/usr/include/x86_64-linux-gnu/bits/atomic_wide_counter.h:
-
-/usr/include/c++/15/bits/requires_hosted.h:
-
-/usr/include/c++/15/bits/locale_facets.h:
-
-/usr/include/c++/15/cstdlib:
-
-/usr/include/c++/15/bits/functional_hash.h:
-
-/usr/include/c++/15/ext/type_traits.h:
-
-/usr/include/c++/15/ostream:
-
-/mnt/c/Users/malob/Documents/CESI/JeudelaVie/include/EtatCellule.h:
-
-/usr/include/c++/15/backward/binders.h:
-
-/usr/include/c++/15/bits/uses_allocator_args.h:
-
-/usr/include/c++/15/bits/exception_ptr.h:
-
-/usr/include/c++/15/cstddef:
-
-/usr/include/c++/15/initializer_list:
-
-/usr/include/c++/15/bits/exception.h:
-
-/mnt/c/Users/malob/Documents/CESI/JeudelaVie/include/Position.h:
-
-/usr/include/alloca.h:
-
-/usr/include/c++/15/bits/stl_iterator.h:
-
-/usr/include/x86_64-linux-gnu/bits/types/__FILE.h:
-
-/usr/include/c++/15/bits/locale_classes.h:
-
-/usr/include/c++/15/bit:
-
-/usr/include/pthread.h:
-
-/usr/include/x86_64-linux-gnu/bits/time.h:
-
-/usr/include/c++/15/bits/basic_ios.tcc:
-
-/mnt/c/Users/malob/Documents/CESI/JeudelaVie/include/EtatMort.h:
-
-/usr/include/c++/15/string_view:
-
-/usr/include/c++/15/bits/postypes.h:
-
-/usr/include/x86_64-linux-gnu/asm/posix_types.h:
-
-/usr/include/c++/15/bits/char_traits.h:
-
-/usr/include/c++/15/bits/istream.tcc:
-
-/usr/include/c++/15/bits/locale_classes.tcc:
-
-/usr/include/c++/15/bits/hash_bytes.h:
-
-/mnt/c/Users/malob/Documents/CESI/JeudelaVie/include/Cellule.h:
-
-/usr/include/c++/15/bits/range_access.h:
-
-/usr/include/c++/15/bits/locale_facets.tcc:
-
-/usr/include/ctype.h:
-
-/usr/include/c++/15/bits/stl_construct.h:
-
-/usr/include/c++/15/bits/cpp_type_traits.h:
-
-/usr/include/c++/15/streambuf:
-
-/usr/include/c++/15/bits/basic_string.h:
+/usr/include/features.h:
 
 /usr/lib/gcc/x86_64-linux-gnu/15/include/stddef.h:
 
@@ -511,21 +422,139 @@ CMakeFiles/JeudelaVie.dir/src/main.cpp.o:
 
 /usr/include/c++/15/tuple:
 
-/usr/include/c++/15/bits/allocator.h:
+/usr/include/c++/15/backward/binders.h:
+
+/usr/include/c++/15/bits/uses_allocator_args.h:
+
+/usr/include/c++/15/bits/basic_string.h:
+
+/usr/include/c++/15/bits/cpp_type_traits.h:
+
+/usr/include/c++/15/streambuf:
+
+/usr/include/c++/15/bits/char_traits.h:
+
+/usr/include/x86_64-linux-gnu/bits/waitstatus.h:
+
+/usr/include/c++/15/bits/memory_resource.h:
+
+/mnt/c/Users/malob/Documents/CESI/JeudelaVie/src/main.cpp:
+
+/usr/include/c++/15/cstddef:
+
+/usr/include/c++/15/bits/exception_ptr.h:
+
+/usr/include/pthread.h:
+
+/usr/include/c++/15/bit:
+
+/usr/include/x86_64-linux-gnu/c++/15/bits/c++allocator.h:
+
+/mnt/c/Users/malob/Documents/CESI/JeudelaVie/include/Regles.h:
+
+/mnt/c/Users/malob/Documents/CESI/JeudelaVie/include/Position.h:
+
+/mnt/c/Users/malob/Documents/CESI/JeudelaVie/include/Voisins.h:
+
+/usr/include/x86_64-linux-gnu/bits/errno.h:
+
+/usr/include/wctype.h:
+
+/usr/include/c++/15/bits/ostream_insert.h:
+
+/mnt/c/Users/malob/Documents/CESI/JeudelaVie/include/RegleConway.h:
+
+/usr/include/x86_64-linux-gnu/bits/types/__FILE.h:
+
+/usr/include/c++/15/bits/locale_classes.h:
+
+/usr/include/x86_64-linux-gnu/sys/types.h:
+
+/usr/include/c++/15/bits/charconv.h:
 
 /usr/include/stdc-predef.h:
 
 /usr/include/asm-generic/posix_types.h:
 
+/usr/include/c++/15/bits/allocator.h:
+
 /usr/include/x86_64-linux-gnu/sys/single_threaded.h:
 
 /usr/include/c++/15/bits/stl_iterator_base_types.h:
 
-/usr/include/asm-generic/errno.h:
+/mnt/c/Users/malob/Documents/CESI/JeudelaVie/include/EtatVivant.h:
+
+/mnt/c/Users/malob/Documents/CESI/JeudelaVie/include/EtatCellule.h:
+
+/usr/include/c++/15/bits/memoryfwd.h:
+
+/usr/include/asm-generic/int-ll64.h:
+
+/usr/include/c++/15/bits/exception.h:
+
+/usr/include/c++/15/initializer_list:
+
+/mnt/c/Users/malob/Documents/CESI/JeudelaVie/include/JeuDeLaVie.h:
+
+/usr/include/c++/15/new:
+
+/usr/include/x86_64-linux-gnu/bits/pthread_stack_min-dynamic.h:
+
+/usr/include/c++/15/bits/invoke.h:
+
+/usr/include/linux/errno.h:
+
+/usr/include/x86_64-linux-gnu/bits/types/__fpos_t.h:
+
+/mnt/c/Users/malob/Documents/CESI/JeudelaVie/include/Torique.h:
+
+/lib64/ld-linux-x86-64.so.2:
+
+/usr/include/x86_64-linux-gnu/bits/types/time_t.h:
+
+/usr/include/c++/15/bits/nested_exception.h:
+
+/usr/include/x86_64-linux-gnu/bits/types/sigset_t.h:
+
+/usr/include/c++/15/bits/vector.tcc:
+
+/usr/include/c++/15/ext/type_traits.h:
+
+/usr/include/c++/15/bits/functional_hash.h:
+
+/mnt/c/Users/malob/Documents/CESI/JeudelaVie/include/GestionGrille.h:
+
+/usr/include/x86_64-linux-gnu/asm/posix_types.h:
+
+/usr/include/c++/15/bits/postypes.h:
+
+/mnt/c/Users/malob/Documents/CESI/JeudelaVie/include/EtatMort.h:
+
+/usr/include/c++/15/string_view:
+
+/usr/include/c++/15/bits/locale_classes.tcc:
+
+/usr/include/c++/15/bits/hash_bytes.h:
+
+/mnt/c/Users/malob/Documents/CESI/JeudelaVie/include/Cellule.h:
+
+/usr/include/alloca.h:
+
+/usr/include/asm-generic/bitsperlong.h:
+
+/usr/lib/x86_64-linux-gnu/libm.so.6:
+
+/usr/include/c++/15/debug/assertions.h:
+
+/usr/include/c++/15/bits/std_abs.h:
+
+/usr/include/c++/15/typeinfo:
 
 /usr/include/c++/15/bits/basic_ios.h:
 
 /usr/include/x86_64-linux-gnu/c++/15/bits/gthr.h:
+
+/mnt/c/Users/malob/Documents/CESI/JeudelaVie/include/Normale.h:
 
 /usr/include/c++/15/bits/new_allocator.h:
 
@@ -535,19 +564,63 @@ CMakeFiles/JeudelaVie.dir/src/main.cpp.o:
 
 /usr/include/c++/15/bits/version.h:
 
-/usr/include/x86_64-linux-gnu/sys/types.h:
+/usr/include/asm-generic/errno.h:
 
-/usr/include/c++/15/bits/charconv.h:
+/usr/include/x86_64-linux-gnu/asm/posix_types_64.h:
+
+/usr/include/asm-generic/errno-base.h:
+
+/usr/include/asm-generic/types.h:
+
+/usr/include/c++/15/bits/istream.tcc:
+
+/mnt/c/Users/malob/Documents/CESI/JeudelaVie/include/Grille.h:
+
+/usr/include/x86_64-linux-gnu/bits/time.h:
+
+/usr/include/c++/15/bits/basic_ios.tcc:
+
+/usr/include/x86_64-linux-gnu/bits/types/struct_timespec.h:
+
+/usr/include/c++/15/bits/exception_defines.h:
+
+/usr/include/c++/15/bits/predefined_ops.h:
 
 /usr/include/c++/15/bits/ptr_traits.h:
 
 /usr/include/c++/15/debug/debug.h:
 
-/usr/include/x86_64-linux-gnu/bits/types/struct_timespec.h:
+/usr/include/c++/15/bits/range_access.h:
 
-/usr/include/c++/15/bits/predefined_ops.h:
+/usr/include/c++/15/bits/locale_facets.tcc:
 
-/usr/include/c++/15/bits/exception_defines.h:
+/usr/include/ctype.h:
+
+/usr/include/c++/15/type_traits:
+
+/usr/include/c++/15/bits/refwrap.h:
+
+/usr/include/x86_64-linux-gnu/bits/atomic_wide_counter.h:
+
+/usr/include/c++/15/bits/locale_facets.h:
+
+/usr/include/c++/15/cstdlib:
+
+/usr/include/c++/15/bits/requires_hosted.h:
+
+/usr/include/c++/15/ostream:
+
+/usr/include/c++/15/bits/stl_construct.h:
+
+/usr/include/x86_64-linux-gnu/bits/types/struct_timeval.h:
+
+/usr/include/x86_64-linux-gnu/asm/errno.h:
+
+/usr/include/c++/15/bits/stl_uninitialized.h:
+
+/usr/include/c++/15/cwctype:
+
+/usr/include/c++/15/bits/stl_vector.h:
 
 /usr/include/c++/15/bits/streambuf.tcc:
 
@@ -562,12 +635,6 @@ CMakeFiles/JeudelaVie.dir/src/main.cpp.o:
 /usr/include/errno.h:
 
 /usr/include/c++/15/bits/string_view.tcc:
-
-/usr/include/x86_64-linux-gnu/bits/errno.h:
-
-/usr/include/c++/15/bits/ostream_insert.h:
-
-/usr/include/wctype.h:
 
 /usr/include/c++/15/bits/utility.h:
 
@@ -613,14 +680,6 @@ CMakeFiles/JeudelaVie.dir/src/main.cpp.o:
 
 /usr/include/c++/15/iosfwd:
 
-/usr/include/c++/15/new:
-
-/usr/include/x86_64-linux-gnu/bits/pthread_stack_min-dynamic.h:
-
-/usr/include/c++/15/bits/invoke.h:
-
-/usr/include/linux/errno.h:
-
 /usr/include/c++/15/pstl/pstl_config.h:
 
 /usr/include/c++/15/stdexcept:
@@ -632,6 +691,12 @@ CMakeFiles/JeudelaVie.dir/src/main.cpp.o:
 /usr/include/x86_64-linux-gnu/sys/cdefs.h:
 
 /usr/include/c++/15/system_error:
+
+/usr/include/c++/15/bits/stl_iterator.h:
+
+/usr/include/c++/15/bits/stl_bvector.h:
+
+/usr/include/c++/15/vector:
 
 /usr/include/features-time64.h:
 
@@ -646,29 +711,3 @@ CMakeFiles/JeudelaVie.dir/src/main.cpp.o:
 /usr/include/c++/15/ext/alloc_traits.h:
 
 /usr/include/linux/types.h:
-
-/usr/include/x86_64-linux-gnu/bits/pthreadtypes-arch.h:
-
-/usr/include/x86_64-linux-gnu/asm/bitsperlong.h:
-
-/usr/include/locale.h:
-
-/usr/lib/gcc/x86_64-linux-gnu/15/crtbeginS.o:
-
-/usr/include/sched.h:
-
-/usr/include/stdio.h:
-
-/usr/include/stdlib.h:
-
-/usr/include/time.h:
-
-/usr/include/c++/15/bits/ios_base.h:
-
-/usr/include/wchar.h:
-
-/usr/include/asm-generic/errno-base.h:
-
-/usr/include/asm-generic/types.h:
-
-/usr/include/x86_64-linux-gnu/asm/posix_types_64.h:
