@@ -8,6 +8,11 @@ class Cellule {
     private :
         EtatCellule* etat;
         bool obstacle;
+    public:
+        bool estObstacle();
+        bool estVivante();
+        void setObstacle(bool obstacle);
+        void setVivante(bool vivante);
 };
 
 } 
