@@ -9,7 +9,7 @@ namespace Mode_Jeu {
     private: 
         std::string nomFichierEntree;
     public:
-        ModeConsole(JeuDeLaVie& j, std::string f);
+        ModeConsole(JeuDeLaVie& j, std::string fichier);
         void executer(int i) override;
     };
 }

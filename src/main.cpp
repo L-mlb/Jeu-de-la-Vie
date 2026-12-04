@@ -21,5 +21,16 @@
 #include "Fichier.h"
 
 int main(){
+    Position_Cellule::Position p(2, 5);
+
+    std::cout << p.getLigne() << '\n';
+    std::cout << p.getColonne() << '\n';
+
+    Cellule_Jeu::EtatVivant vivant;
+    Cellule_Jeu::EtatMort mort;
+
+    std::cout << vivant.estVivante() << '\n';
+    std::cout << mort.estVivante() << '\n';
+
     return 0;
 }

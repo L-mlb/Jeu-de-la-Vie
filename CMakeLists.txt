@@ -1,6 +1,11 @@
 cmake_minimum_required(VERSION 3.10.0)
 project(JeudelaVie VERSION 0.1.0 LANGUAGES C CXX)
 
-add_executable(JeudelaVie src/main.cpp)
+add_executable(JeudelaVie
+    src/main.cpp
+    src/Position.cpp
+    src/EtatVivant.cpp
+    src/EtatMort.cpp
+)
 
 target_include_directories(JeudelaVie PRIVATE include)

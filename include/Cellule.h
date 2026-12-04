@@ -12,9 +12,25 @@ namespace Cellule_Jeu {
             Cellule& operator=(const Cellule& autre);
             ~Cellule();
 
+<<<<<<< HEAD
             bool estObstacle() const;
             bool estVivante() const;
             void setObstacle(bool obstacle);
             void setVivante(bool vivante);
     };
 } 
+=======
+class Cellule {
+    private :
+        EtatCellule* etat;
+        bool obstacle;
+    public:
+        Cellule();
+        bool estObstacle();
+        bool estVivante();
+        void setObstacle(bool obstacle);
+        void setVivante(bool vivante);
+};
+
+} 
+>>>>>>> e17cfca (Ajout fichier Position.cpp  EtatVivant.cpp et EtatMort.cpp + modif CMakeLists.txt + ajout main pour tester le bon fonctionnement des fichiers.cpp)

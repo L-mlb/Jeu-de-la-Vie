@@ -129,6 +129,78 @@ JeudelaVie/fast:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/JeudelaVie.dir/build.make CMakeFiles/JeudelaVie.dir/build
 .PHONY : JeudelaVie/fast
 
+src/EtatMort.o: src/EtatMort.cpp.o
+.PHONY : src/EtatMort.o
+
+# target to build an object file
+src/EtatMort.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/JeudelaVie.dir/build.make CMakeFiles/JeudelaVie.dir/src/EtatMort.cpp.o
+.PHONY : src/EtatMort.cpp.o
+
+src/EtatMort.i: src/EtatMort.cpp.i
+.PHONY : src/EtatMort.i
+
+# target to preprocess a source file
+src/EtatMort.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/JeudelaVie.dir/build.make CMakeFiles/JeudelaVie.dir/src/EtatMort.cpp.i
+.PHONY : src/EtatMort.cpp.i
+
+src/EtatMort.s: src/EtatMort.cpp.s
+.PHONY : src/EtatMort.s
+
+# target to generate assembly for a file
+src/EtatMort.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/JeudelaVie.dir/build.make CMakeFiles/JeudelaVie.dir/src/EtatMort.cpp.s
+.PHONY : src/EtatMort.cpp.s
+
+src/EtatVivant.o: src/EtatVivant.cpp.o
+.PHONY : src/EtatVivant.o
+
+# target to build an object file
+src/EtatVivant.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/JeudelaVie.dir/build.make CMakeFiles/JeudelaVie.dir/src/EtatVivant.cpp.o
+.PHONY : src/EtatVivant.cpp.o
+
+src/EtatVivant.i: src/EtatVivant.cpp.i
+.PHONY : src/EtatVivant.i
+
+# target to preprocess a source file
+src/EtatVivant.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/JeudelaVie.dir/build.make CMakeFiles/JeudelaVie.dir/src/EtatVivant.cpp.i
+.PHONY : src/EtatVivant.cpp.i
+
+src/EtatVivant.s: src/EtatVivant.cpp.s
+.PHONY : src/EtatVivant.s
+
+# target to generate assembly for a file
+src/EtatVivant.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/JeudelaVie.dir/build.make CMakeFiles/JeudelaVie.dir/src/EtatVivant.cpp.s
+.PHONY : src/EtatVivant.cpp.s
+
+src/Position.o: src/Position.cpp.o
+.PHONY : src/Position.o
+
+# target to build an object file
+src/Position.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/JeudelaVie.dir/build.make CMakeFiles/JeudelaVie.dir/src/Position.cpp.o
+.PHONY : src/Position.cpp.o
+
+src/Position.i: src/Position.cpp.i
+.PHONY : src/Position.i
+
+# target to preprocess a source file
+src/Position.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/JeudelaVie.dir/build.make CMakeFiles/JeudelaVie.dir/src/Position.cpp.i
+.PHONY : src/Position.cpp.i
+
+src/Position.s: src/Position.cpp.s
+.PHONY : src/Position.s
+
+# target to generate assembly for a file
+src/Position.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/JeudelaVie.dir/build.make CMakeFiles/JeudelaVie.dir/src/Position.cpp.s
+.PHONY : src/Position.cpp.s
+
 src/main.o: src/main.cpp.o
 .PHONY : src/main.o
 
@@ -162,6 +234,15 @@ help:
 	@echo "... edit_cache"
 	@echo "... rebuild_cache"
 	@echo "... JeudelaVie"
+	@echo "... src/EtatMort.o"
+	@echo "... src/EtatMort.i"
+	@echo "... src/EtatMort.s"
+	@echo "... src/EtatVivant.o"
+	@echo "... src/EtatVivant.i"
+	@echo "... src/EtatVivant.s"
+	@echo "... src/Position.o"
+	@echo "... src/Position.i"
+	@echo "... src/Position.s"
 	@echo "... src/main.o"
 	@echo "... src/main.i"
 	@echo "... src/main.s"

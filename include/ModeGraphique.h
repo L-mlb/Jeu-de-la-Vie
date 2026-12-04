@@ -8,7 +8,7 @@ namespace Mode_Jeu {
         private:
             int tailleCellule;
         public:
-            ModeGraphique(JeuDeLaVie& j, int t);
+            ModeGraphique(JeuDeLaVie& j, int taille);
             void executer(int i) override;
             void afficherGrille();
             void gererEvenements();

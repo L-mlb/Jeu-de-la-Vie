@@ -1,5 +1,11 @@
 file(REMOVE_RECURSE
   "CMakeFiles/JeudelaVie.dir/link.d"
+  "CMakeFiles/JeudelaVie.dir/src/EtatMort.cpp.o"
+  "CMakeFiles/JeudelaVie.dir/src/EtatMort.cpp.o.d"
+  "CMakeFiles/JeudelaVie.dir/src/EtatVivant.cpp.o"
+  "CMakeFiles/JeudelaVie.dir/src/EtatVivant.cpp.o.d"
+  "CMakeFiles/JeudelaVie.dir/src/Position.cpp.o"
+  "CMakeFiles/JeudelaVie.dir/src/Position.cpp.o.d"
   "CMakeFiles/JeudelaVie.dir/src/main.cpp.o"
   "CMakeFiles/JeudelaVie.dir/src/main.cpp.o.d"
   "JeudelaVie"

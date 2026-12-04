@@ -177,4 +177,8 @@ CMakeFiles/JeudelaVie.dir/src/main.cpp.o: \
  /mnt/c/Users/malob/Documents/CESI/JeudelaVie/include/Voisins.h \
  /mnt/c/Users/malob/Documents/CESI/JeudelaVie/include/Regles.h \
  /mnt/c/Users/malob/Documents/CESI/JeudelaVie/include/RegleConway.h \
- /mnt/c/Users/malob/Documents/CESI/JeudelaVie/include/JeuDeLaVie.h
+ /mnt/c/Users/malob/Documents/CESI/JeudelaVie/include/JeuDeLaVie.h \
+ /mnt/c/Users/malob/Documents/CESI/JeudelaVie/include/Mode.h \
+ /mnt/c/Users/malob/Documents/CESI/JeudelaVie/include/ModeConsole.h \
+ /mnt/c/Users/malob/Documents/CESI/JeudelaVie/include/ModeGraphique.h \
+ /mnt/c/Users/malob/Documents/CESI/JeudelaVie/include/Fichier.h
