@@ -1,18 +1,20 @@
 #pragma once // sert à dire au programme de ne pas inclure plusieurs fois le même fichier appelé par un include "fichier.h"
-
 #include "EtatCellule.h"
 
 namespace Cellule_Jeu {
+    class Cellule {
+        private:
+            EtatCellule* etat;
+            bool obstacle;
+        public:
+            Cellule(bool vivante = false, bool obstacle = false);
+            Cellule(const Cellule& autre);
+            Cellule& operator=(const Cellule& autre);
+            ~Cellule();
 
-class Cellule {
-    private :
-        EtatCellule* etat;
-        bool obstacle;
-    public:
-        bool estObstacle();
-        bool estVivante();
-        void setObstacle(bool obstacle);
-        void setVivante(bool vivante);
-};
-
+            bool estObstacle() const;
+            bool estVivante() const;
+            void setObstacle(bool obstacle);
+            void setVivante(bool vivante);
+    };
 } 
