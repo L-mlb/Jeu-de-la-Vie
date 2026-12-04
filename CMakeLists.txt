@@ -6,6 +6,7 @@ add_executable(JeudelaVie
     src/Position.cpp
     src/EtatVivant.cpp
     src/EtatMort.cpp
+    src/Cellule.cpp
 )
 
 target_include_directories(JeudelaVie PRIVATE include)

@@ -12,6 +12,7 @@ namespace Cellule_Jeu {
             bool estVivante();
             void setObstacle(bool obstacle);
             void setVivante(bool vivante);
+            ~Cellule();
     };
 
 } 

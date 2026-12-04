@@ -129,6 +129,30 @@ JeudelaVie/fast:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/JeudelaVie.dir/build.make CMakeFiles/JeudelaVie.dir/build
 .PHONY : JeudelaVie/fast
 
+src/Cellule.o: src/Cellule.cpp.o
+.PHONY : src/Cellule.o
+
+# target to build an object file
+src/Cellule.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/JeudelaVie.dir/build.make CMakeFiles/JeudelaVie.dir/src/Cellule.cpp.o
+.PHONY : src/Cellule.cpp.o
+
+src/Cellule.i: src/Cellule.cpp.i
+.PHONY : src/Cellule.i
+
+# target to preprocess a source file
+src/Cellule.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/JeudelaVie.dir/build.make CMakeFiles/JeudelaVie.dir/src/Cellule.cpp.i
+.PHONY : src/Cellule.cpp.i
+
+src/Cellule.s: src/Cellule.cpp.s
+.PHONY : src/Cellule.s
+
+# target to generate assembly for a file
+src/Cellule.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/JeudelaVie.dir/build.make CMakeFiles/JeudelaVie.dir/src/Cellule.cpp.s
+.PHONY : src/Cellule.cpp.s
+
 src/EtatMort.o: src/EtatMort.cpp.o
 .PHONY : src/EtatMort.o
 
@@ -234,6 +258,9 @@ help:
 	@echo "... edit_cache"
 	@echo "... rebuild_cache"
 	@echo "... JeudelaVie"
+	@echo "... src/Cellule.o"
+	@echo "... src/Cellule.i"
+	@echo "... src/Cellule.s"
 	@echo "... src/EtatMort.o"
 	@echo "... src/EtatMort.i"
 	@echo "... src/EtatMort.s"
