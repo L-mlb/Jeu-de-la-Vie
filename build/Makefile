@@ -201,6 +201,30 @@ src/EtatVivant.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/JeudelaVie.dir/build.make CMakeFiles/JeudelaVie.dir/src/EtatVivant.cpp.s
 .PHONY : src/EtatVivant.cpp.s
 
+src/Grille.o: src/Grille.cpp.o
+.PHONY : src/Grille.o
+
+# target to build an object file
+src/Grille.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/JeudelaVie.dir/build.make CMakeFiles/JeudelaVie.dir/src/Grille.cpp.o
+.PHONY : src/Grille.cpp.o
+
+src/Grille.i: src/Grille.cpp.i
+.PHONY : src/Grille.i
+
+# target to preprocess a source file
+src/Grille.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/JeudelaVie.dir/build.make CMakeFiles/JeudelaVie.dir/src/Grille.cpp.i
+.PHONY : src/Grille.cpp.i
+
+src/Grille.s: src/Grille.cpp.s
+.PHONY : src/Grille.s
+
+# target to generate assembly for a file
+src/Grille.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/JeudelaVie.dir/build.make CMakeFiles/JeudelaVie.dir/src/Grille.cpp.s
+.PHONY : src/Grille.cpp.s
+
 src/Position.o: src/Position.cpp.o
 .PHONY : src/Position.o
 
@@ -267,6 +291,9 @@ help:
 	@echo "... src/EtatVivant.o"
 	@echo "... src/EtatVivant.i"
 	@echo "... src/EtatVivant.s"
+	@echo "... src/Grille.o"
+	@echo "... src/Grille.i"
+	@echo "... src/Grille.s"
 	@echo "... src/Position.o"
 	@echo "... src/Position.i"
 	@echo "... src/Position.s"
