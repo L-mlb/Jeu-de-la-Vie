@@ -8,6 +8,7 @@ add_executable(JeudelaVie
     src/EtatMort.cpp
     src/Cellule.cpp
     src/Grille.cpp
+    srec/Normale.cpp
 )
 
 target_include_directories(JeudelaVie PRIVATE include)
