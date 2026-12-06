@@ -225,6 +225,30 @@ src/Grille.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/JeudelaVie.dir/build.make CMakeFiles/JeudelaVie.dir/src/Grille.cpp.s
 .PHONY : src/Grille.cpp.s
 
+src/Normale.o: src/Normale.cpp.o
+.PHONY : src/Normale.o
+
+# target to build an object file
+src/Normale.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/JeudelaVie.dir/build.make CMakeFiles/JeudelaVie.dir/src/Normale.cpp.o
+.PHONY : src/Normale.cpp.o
+
+src/Normale.i: src/Normale.cpp.i
+.PHONY : src/Normale.i
+
+# target to preprocess a source file
+src/Normale.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/JeudelaVie.dir/build.make CMakeFiles/JeudelaVie.dir/src/Normale.cpp.i
+.PHONY : src/Normale.cpp.i
+
+src/Normale.s: src/Normale.cpp.s
+.PHONY : src/Normale.s
+
+# target to generate assembly for a file
+src/Normale.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/JeudelaVie.dir/build.make CMakeFiles/JeudelaVie.dir/src/Normale.cpp.s
+.PHONY : src/Normale.cpp.s
+
 src/Position.o: src/Position.cpp.o
 .PHONY : src/Position.o
 
@@ -248,6 +272,54 @@ src/Position.s: src/Position.cpp.s
 src/Position.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/JeudelaVie.dir/build.make CMakeFiles/JeudelaVie.dir/src/Position.cpp.s
 .PHONY : src/Position.cpp.s
+
+src/Torique.o: src/Torique.cpp.o
+.PHONY : src/Torique.o
+
+# target to build an object file
+src/Torique.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/JeudelaVie.dir/build.make CMakeFiles/JeudelaVie.dir/src/Torique.cpp.o
+.PHONY : src/Torique.cpp.o
+
+src/Torique.i: src/Torique.cpp.i
+.PHONY : src/Torique.i
+
+# target to preprocess a source file
+src/Torique.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/JeudelaVie.dir/build.make CMakeFiles/JeudelaVie.dir/src/Torique.cpp.i
+.PHONY : src/Torique.cpp.i
+
+src/Torique.s: src/Torique.cpp.s
+.PHONY : src/Torique.s
+
+# target to generate assembly for a file
+src/Torique.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/JeudelaVie.dir/build.make CMakeFiles/JeudelaVie.dir/src/Torique.cpp.s
+.PHONY : src/Torique.cpp.s
+
+src/Voisins.o: src/Voisins.cpp.o
+.PHONY : src/Voisins.o
+
+# target to build an object file
+src/Voisins.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/JeudelaVie.dir/build.make CMakeFiles/JeudelaVie.dir/src/Voisins.cpp.o
+.PHONY : src/Voisins.cpp.o
+
+src/Voisins.i: src/Voisins.cpp.i
+.PHONY : src/Voisins.i
+
+# target to preprocess a source file
+src/Voisins.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/JeudelaVie.dir/build.make CMakeFiles/JeudelaVie.dir/src/Voisins.cpp.i
+.PHONY : src/Voisins.cpp.i
+
+src/Voisins.s: src/Voisins.cpp.s
+.PHONY : src/Voisins.s
+
+# target to generate assembly for a file
+src/Voisins.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/JeudelaVie.dir/build.make CMakeFiles/JeudelaVie.dir/src/Voisins.cpp.s
+.PHONY : src/Voisins.cpp.s
 
 src/main.o: src/main.cpp.o
 .PHONY : src/main.o
@@ -294,9 +366,18 @@ help:
 	@echo "... src/Grille.o"
 	@echo "... src/Grille.i"
 	@echo "... src/Grille.s"
+	@echo "... src/Normale.o"
+	@echo "... src/Normale.i"
+	@echo "... src/Normale.s"
 	@echo "... src/Position.o"
 	@echo "... src/Position.i"
 	@echo "... src/Position.s"
+	@echo "... src/Torique.o"
+	@echo "... src/Torique.i"
+	@echo "... src/Torique.s"
+	@echo "... src/Voisins.o"
+	@echo "... src/Voisins.i"
+	@echo "... src/Voisins.s"
 	@echo "... src/main.o"
 	@echo "... src/main.i"
 	@echo "... src/main.s"

@@ -87,9 +87,92 @@ CMakeFiles/JeudelaVie.dir/src/Grille.cpp.o: /mnt/c/Users/malob/Documents/CESI/Je
   /usr/include/x86_64-linux-gnu/sys/cdefs.h \
   /usr/lib/gcc/x86_64-linux-gnu/15/include/stddef.h
 
+CMakeFiles/JeudelaVie.dir/src/Normale.cpp.o: /mnt/c/Users/malob/Documents/CESI/JeudelaVie/src/Normale.cpp \
+  /mnt/c/Users/malob/Documents/CESI/JeudelaVie/include/GestionGrille.h \
+  /mnt/c/Users/malob/Documents/CESI/JeudelaVie/include/Normale.h \
+  /mnt/c/Users/malob/Documents/CESI/JeudelaVie/include/Position.h \
+  /usr/include/stdc-predef.h
+
 CMakeFiles/JeudelaVie.dir/src/Position.cpp.o: /mnt/c/Users/malob/Documents/CESI/JeudelaVie/src/Position.cpp \
   /mnt/c/Users/malob/Documents/CESI/JeudelaVie/include/Position.h \
   /usr/include/stdc-predef.h
+
+CMakeFiles/JeudelaVie.dir/src/Torique.cpp.o: /mnt/c/Users/malob/Documents/CESI/JeudelaVie/src/Torique.cpp \
+  /mnt/c/Users/malob/Documents/CESI/JeudelaVie/include/GestionGrille.h \
+  /mnt/c/Users/malob/Documents/CESI/JeudelaVie/include/Position.h \
+  /mnt/c/Users/malob/Documents/CESI/JeudelaVie/include/Torique.h \
+  /usr/include/stdc-predef.h
+
+CMakeFiles/JeudelaVie.dir/src/Voisins.cpp.o: /mnt/c/Users/malob/Documents/CESI/JeudelaVie/src/Voisins.cpp \
+  /mnt/c/Users/malob/Documents/CESI/JeudelaVie/include/Cellule.h \
+  /mnt/c/Users/malob/Documents/CESI/JeudelaVie/include/EtatCellule.h \
+  /mnt/c/Users/malob/Documents/CESI/JeudelaVie/include/GestionGrille.h \
+  /mnt/c/Users/malob/Documents/CESI/JeudelaVie/include/Grille.h \
+  /mnt/c/Users/malob/Documents/CESI/JeudelaVie/include/Position.h \
+  /mnt/c/Users/malob/Documents/CESI/JeudelaVie/include/Voisins.h \
+  /usr/include/c++/15/backward/binders.h \
+  /usr/include/c++/15/bit \
+  /usr/include/c++/15/bits/alloc_traits.h \
+  /usr/include/c++/15/bits/allocator.h \
+  /usr/include/c++/15/bits/concept_check.h \
+  /usr/include/c++/15/bits/cpp_type_traits.h \
+  /usr/include/c++/15/bits/exception.h \
+  /usr/include/c++/15/bits/exception_defines.h \
+  /usr/include/c++/15/bits/functexcept.h \
+  /usr/include/c++/15/bits/functional_hash.h \
+  /usr/include/c++/15/bits/hash_bytes.h \
+  /usr/include/c++/15/bits/invoke.h \
+  /usr/include/c++/15/bits/memory_resource.h \
+  /usr/include/c++/15/bits/memoryfwd.h \
+  /usr/include/c++/15/bits/move.h \
+  /usr/include/c++/15/bits/new_allocator.h \
+  /usr/include/c++/15/bits/predefined_ops.h \
+  /usr/include/c++/15/bits/ptr_traits.h \
+  /usr/include/c++/15/bits/range_access.h \
+  /usr/include/c++/15/bits/refwrap.h \
+  /usr/include/c++/15/bits/requires_hosted.h \
+  /usr/include/c++/15/bits/stl_algobase.h \
+  /usr/include/c++/15/bits/stl_bvector.h \
+  /usr/include/c++/15/bits/stl_construct.h \
+  /usr/include/c++/15/bits/stl_function.h \
+  /usr/include/c++/15/bits/stl_iterator.h \
+  /usr/include/c++/15/bits/stl_iterator_base_funcs.h \
+  /usr/include/c++/15/bits/stl_iterator_base_types.h \
+  /usr/include/c++/15/bits/stl_pair.h \
+  /usr/include/c++/15/bits/stl_uninitialized.h \
+  /usr/include/c++/15/bits/stl_vector.h \
+  /usr/include/c++/15/bits/uses_allocator.h \
+  /usr/include/c++/15/bits/uses_allocator_args.h \
+  /usr/include/c++/15/bits/utility.h \
+  /usr/include/c++/15/bits/vector.tcc \
+  /usr/include/c++/15/bits/version.h \
+  /usr/include/c++/15/concepts \
+  /usr/include/c++/15/cstddef \
+  /usr/include/c++/15/debug/assertions.h \
+  /usr/include/c++/15/debug/debug.h \
+  /usr/include/c++/15/ext/alloc_traits.h \
+  /usr/include/c++/15/ext/numeric_traits.h \
+  /usr/include/c++/15/ext/type_traits.h \
+  /usr/include/c++/15/initializer_list \
+  /usr/include/c++/15/new \
+  /usr/include/c++/15/pstl/pstl_config.h \
+  /usr/include/c++/15/tuple \
+  /usr/include/c++/15/type_traits \
+  /usr/include/c++/15/vector \
+  /usr/include/features-time64.h \
+  /usr/include/features.h \
+  /usr/include/stdc-predef.h \
+  /usr/include/x86_64-linux-gnu/bits/long-double.h \
+  /usr/include/x86_64-linux-gnu/bits/timesize.h \
+  /usr/include/x86_64-linux-gnu/bits/wordsize.h \
+  /usr/include/x86_64-linux-gnu/c++/15/bits/c++allocator.h \
+  /usr/include/x86_64-linux-gnu/c++/15/bits/c++config.h \
+  /usr/include/x86_64-linux-gnu/c++/15/bits/cpu_defines.h \
+  /usr/include/x86_64-linux-gnu/c++/15/bits/os_defines.h \
+  /usr/include/x86_64-linux-gnu/gnu/stubs-64.h \
+  /usr/include/x86_64-linux-gnu/gnu/stubs.h \
+  /usr/include/x86_64-linux-gnu/sys/cdefs.h \
+  /usr/lib/gcc/x86_64-linux-gnu/15/include/stddef.h
 
 CMakeFiles/JeudelaVie.dir/src/main.cpp.o: /mnt/c/Users/malob/Documents/CESI/JeudelaVie/src/main.cpp \
   /mnt/c/Users/malob/Documents/CESI/JeudelaVie/include/Cellule.h \
@@ -335,11 +418,16 @@ JeudelaVie: /lib64/ld-linux-x86-64.so.2 \
   CMakeFiles/JeudelaVie.dir/src/EtatMort.cpp.o \
   CMakeFiles/JeudelaVie.dir/src/EtatVivant.cpp.o \
   CMakeFiles/JeudelaVie.dir/src/Grille.cpp.o \
+  CMakeFiles/JeudelaVie.dir/src/Normale.cpp.o \
   CMakeFiles/JeudelaVie.dir/src/Position.cpp.o \
+  CMakeFiles/JeudelaVie.dir/src/Torique.cpp.o \
+  CMakeFiles/JeudelaVie.dir/src/Voisins.cpp.o \
   CMakeFiles/JeudelaVie.dir/src/main.cpp.o
 
 
 CMakeFiles/JeudelaVie.dir/src/main.cpp.o:
+
+CMakeFiles/JeudelaVie.dir/src/Torique.cpp.o:
 
 CMakeFiles/JeudelaVie.dir/src/Grille.cpp.o:
 
@@ -493,6 +581,10 @@ CMakeFiles/JeudelaVie.dir/src/Cellule.cpp.o:
 
 /usr/include/c++/15/ios:
 
+/usr/include/x86_64-linux-gnu/bits/timex.h:
+
+/usr/include/c++/15/exception:
+
 /mnt/c/Users/malob/Documents/CESI/JeudelaVie/include/EtatVivant.h:
 
 /usr/include/c++/15/bits/utility.h:
@@ -527,11 +619,19 @@ CMakeFiles/JeudelaVie.dir/src/Cellule.cpp.o:
 
 /usr/include/c++/15/bits/vector.tcc:
 
+/mnt/c/Users/malob/Documents/CESI/JeudelaVie/src/Torique.cpp:
+
 /lib64/ld-linux-x86-64.so.2:
 
 /usr/include/x86_64-linux-gnu/bits/types/time_t.h:
 
 /usr/include/c++/15/bits/nested_exception.h:
+
+CMakeFiles/JeudelaVie.dir/src/EtatMort.cpp.o:
+
+/usr/include/c++/15/cwchar:
+
+/usr/include/c++/15/bits/stl_function.h:
 
 /usr/include/features.h:
 
@@ -665,6 +765,8 @@ CMakeFiles/JeudelaVie.dir/src/Cellule.cpp.o:
 
 /usr/include/c++/15/type_traits:
 
+CMakeFiles/JeudelaVie.dir/src/Voisins.cpp.o:
+
 /usr/include/c++/15/bits/ostream.tcc:
 
 /usr/include/c++/15/tuple:
@@ -691,6 +793,8 @@ CMakeFiles/JeudelaVie.dir/src/Cellule.cpp.o:
 
 /usr/include/c++/15/bits/exception_defines.h:
 
+CMakeFiles/JeudelaVie.dir/src/Normale.cpp.o:
+
 /usr/include/c++/15/bits/stl_iterator.h:
 
 /usr/include/c++/15/bits/stl_bvector.h:
@@ -703,7 +807,11 @@ CMakeFiles/JeudelaVie.dir/src/Cellule.cpp.o:
 
 /usr/include/features-time64.h:
 
+/mnt/c/Users/malob/Documents/CESI/JeudelaVie/src/Voisins.cpp:
+
 CMakeFiles/JeudelaVie.dir/src/Position.cpp.o:
+
+/mnt/c/Users/malob/Documents/CESI/JeudelaVie/src/Normale.cpp:
 
 /usr/include/x86_64-linux-gnu/bits/timesize.h:
 
@@ -712,16 +820,6 @@ CMakeFiles/JeudelaVie.dir/src/Position.cpp.o:
 /usr/include/c++/15/bits/streambuf.tcc:
 
 /usr/include/x86_64-linux-gnu/c++/15/bits/c++config.h:
-
-CMakeFiles/JeudelaVie.dir/src/EtatMort.cpp.o:
-
-/usr/include/c++/15/bits/stl_function.h:
-
-/usr/include/c++/15/cwchar:
-
-/usr/include/x86_64-linux-gnu/bits/timex.h:
-
-/usr/include/c++/15/exception:
 
 /usr/lib/gcc/x86_64-linux-gnu/15/crtendS.o:
 
@@ -741,6 +839,8 @@ CMakeFiles/JeudelaVie.dir/src/EtatMort.cpp.o:
 
 /usr/include/c++/15/cctype:
 
+/mnt/c/Users/malob/Documents/CESI/JeudelaVie/include/GestionGrille.h:
+
 /usr/include/x86_64-linux-gnu/bits/endian.h:
 
 /usr/include/x86_64-linux-gnu/gnu/stubs.h:
@@ -751,7 +851,11 @@ CMakeFiles/JeudelaVie.dir/src/EtatMort.cpp.o:
 
 /usr/include/c++/15/clocale:
 
-/mnt/c/Users/malob/Documents/CESI/JeudelaVie/include/GestionGrille.h:
+/usr/include/x86_64-linux-gnu/bits/types/__fpos_t.h:
+
+/mnt/c/Users/malob/Documents/CESI/JeudelaVie/include/Torique.h:
+
+/mnt/c/Users/malob/Documents/CESI/JeudelaVie/include/Voisins.h:
 
 /mnt/c/Users/malob/Documents/CESI/JeudelaVie/include/Mode.h:
 
@@ -768,12 +872,6 @@ CMakeFiles/JeudelaVie.dir/src/EtatMort.cpp.o:
 /usr/include/x86_64-linux-gnu/c++/15/bits/c++allocator.h:
 
 /mnt/c/Users/malob/Documents/CESI/JeudelaVie/include/Regles.h:
-
-/usr/include/x86_64-linux-gnu/bits/types/__fpos_t.h:
-
-/mnt/c/Users/malob/Documents/CESI/JeudelaVie/include/Torique.h:
-
-/mnt/c/Users/malob/Documents/CESI/JeudelaVie/include/Voisins.h:
 
 /usr/include/x86_64-linux-gnu/asm/posix_types_64.h:
 

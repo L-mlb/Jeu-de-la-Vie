@@ -9,11 +9,11 @@ namespace Cellule_Jeu {
         obstacle = false;
     }
 
-    bool Cellule::estObstacle() {
+    bool Cellule::estObstacle() const {
         return obstacle;
     }
 
-    bool Cellule::estVivante() {
+    bool Cellule::estVivante() const {
         return etat->estVivante();
     }
 

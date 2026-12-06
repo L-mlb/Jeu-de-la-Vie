@@ -3,7 +3,7 @@
 namespace Cellule_Jeu {
     class EtatCellule {
         public:
-            virtual bool estVivante() = 0;
+            virtual bool estVivante()  = 0;
             virtual ~EtatCellule() = default;
     };  
 }

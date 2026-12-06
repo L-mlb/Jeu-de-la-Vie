@@ -15,6 +15,10 @@ namespace Grille_Jeu {
     int Grille::getHauteur() const {
         return hauteur;
     }
+
+    const Cellule_Jeu::Cellule& Grille::getCellule(Position_Cellule::Position p) const {
+        return cellules[p.getLigne()][p.getColonne()]; // On renvoie cellule[ligne][colonne] 
+    }
 }
 
 

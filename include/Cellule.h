@@ -8,8 +8,8 @@ namespace Cellule_Jeu {
             bool obstacle;
         public:
             Cellule();
-            bool estObstacle();
-            bool estVivante();
+            bool estObstacle() const;
+            bool estVivante() const;
             void setObstacle(bool obstacle);
             void setVivante(bool vivante);
             ~Cellule();
