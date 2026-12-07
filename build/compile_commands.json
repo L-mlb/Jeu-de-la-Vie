@@ -1,0 +1,86 @@
+[
+{
+  "directory": "/mnt/c/Users/malob/Documents/CESI/JeudelaVie/build",
+  "command": "/usr/bin/g++ -I/mnt/c/Users/malob/Documents/CESI/JeudelaVie/include -g -std=c++17 -o CMakeFiles/JeudelaVie.dir/src/main.cpp.o -c /mnt/c/Users/malob/Documents/CESI/JeudelaVie/src/main.cpp",
+  "file": "/mnt/c/Users/malob/Documents/CESI/JeudelaVie/src/main.cpp",
+  "output": "/mnt/c/Users/malob/Documents/CESI/JeudelaVie/build/CMakeFiles/JeudelaVie.dir/src/main.cpp.o"
+},
+{
+  "directory": "/mnt/c/Users/malob/Documents/CESI/JeudelaVie/build",
+  "command": "/usr/bin/g++ -I/mnt/c/Users/malob/Documents/CESI/JeudelaVie/include -g -std=c++17 -o CMakeFiles/JeudelaVie.dir/src/Position.cpp.o -c /mnt/c/Users/malob/Documents/CESI/JeudelaVie/src/Position.cpp",
+  "file": "/mnt/c/Users/malob/Documents/CESI/JeudelaVie/src/Position.cpp",
+  "output": "/mnt/c/Users/malob/Documents/CESI/JeudelaVie/build/CMakeFiles/JeudelaVie.dir/src/Position.cpp.o"
+},
+{
+  "directory": "/mnt/c/Users/malob/Documents/CESI/JeudelaVie/build",
+  "command": "/usr/bin/g++ -I/mnt/c/Users/malob/Documents/CESI/JeudelaVie/include -g -std=c++17 -o CMakeFiles/JeudelaVie.dir/src/EtatVivant.cpp.o -c /mnt/c/Users/malob/Documents/CESI/JeudelaVie/src/EtatVivant.cpp",
+  "file": "/mnt/c/Users/malob/Documents/CESI/JeudelaVie/src/EtatVivant.cpp",
+  "output": "/mnt/c/Users/malob/Documents/CESI/JeudelaVie/build/CMakeFiles/JeudelaVie.dir/src/EtatVivant.cpp.o"
+},
+{
+  "directory": "/mnt/c/Users/malob/Documents/CESI/JeudelaVie/build",
+  "command": "/usr/bin/g++ -I/mnt/c/Users/malob/Documents/CESI/JeudelaVie/include -g -std=c++17 -o CMakeFiles/JeudelaVie.dir/src/EtatMort.cpp.o -c /mnt/c/Users/malob/Documents/CESI/JeudelaVie/src/EtatMort.cpp",
+  "file": "/mnt/c/Users/malob/Documents/CESI/JeudelaVie/src/EtatMort.cpp",
+  "output": "/mnt/c/Users/malob/Documents/CESI/JeudelaVie/build/CMakeFiles/JeudelaVie.dir/src/EtatMort.cpp.o"
+},
+{
+  "directory": "/mnt/c/Users/malob/Documents/CESI/JeudelaVie/build",
+  "command": "/usr/bin/g++ -I/mnt/c/Users/malob/Documents/CESI/JeudelaVie/include -g -std=c++17 -o CMakeFiles/JeudelaVie.dir/src/Cellule.cpp.o -c /mnt/c/Users/malob/Documents/CESI/JeudelaVie/src/Cellule.cpp",
+  "file": "/mnt/c/Users/malob/Documents/CESI/JeudelaVie/src/Cellule.cpp",
+  "output": "/mnt/c/Users/malob/Documents/CESI/JeudelaVie/build/CMakeFiles/JeudelaVie.dir/src/Cellule.cpp.o"
+},
+{
+  "directory": "/mnt/c/Users/malob/Documents/CESI/JeudelaVie/build",
+  "command": "/usr/bin/g++ -I/mnt/c/Users/malob/Documents/CESI/JeudelaVie/include -g -std=c++17 -o CMakeFiles/JeudelaVie.dir/src/Grille.cpp.o -c /mnt/c/Users/malob/Documents/CESI/JeudelaVie/src/Grille.cpp",
+  "file": "/mnt/c/Users/malob/Documents/CESI/JeudelaVie/src/Grille.cpp",
+  "output": "/mnt/c/Users/malob/Documents/CESI/JeudelaVie/build/CMakeFiles/JeudelaVie.dir/src/Grille.cpp.o"
+},
+{
+  "directory": "/mnt/c/Users/malob/Documents/CESI/JeudelaVie/build",
+  "command": "/usr/bin/g++ -I/mnt/c/Users/malob/Documents/CESI/JeudelaVie/include -g -std=c++17 -o CMakeFiles/JeudelaVie.dir/src/Normale.cpp.o -c /mnt/c/Users/malob/Documents/CESI/JeudelaVie/src/Normale.cpp",
+  "file": "/mnt/c/Users/malob/Documents/CESI/JeudelaVie/src/Normale.cpp",
+  "output": "/mnt/c/Users/malob/Documents/CESI/JeudelaVie/build/CMakeFiles/JeudelaVie.dir/src/Normale.cpp.o"
+},
+{
+  "directory": "/mnt/c/Users/malob/Documents/CESI/JeudelaVie/build",
+  "command": "/usr/bin/g++ -I/mnt/c/Users/malob/Documents/CESI/JeudelaVie/include -g -std=c++17 -o CMakeFiles/JeudelaVie.dir/src/Torique.cpp.o -c /mnt/c/Users/malob/Documents/CESI/JeudelaVie/src/Torique.cpp",
+  "file": "/mnt/c/Users/malob/Documents/CESI/JeudelaVie/src/Torique.cpp",
+  "output": "/mnt/c/Users/malob/Documents/CESI/JeudelaVie/build/CMakeFiles/JeudelaVie.dir/src/Torique.cpp.o"
+},
+{
+  "directory": "/mnt/c/Users/malob/Documents/CESI/JeudelaVie/build",
+  "command": "/usr/bin/g++ -I/mnt/c/Users/malob/Documents/CESI/JeudelaVie/include -g -std=c++17 -o CMakeFiles/JeudelaVie.dir/src/Voisins.cpp.o -c /mnt/c/Users/malob/Documents/CESI/JeudelaVie/src/Voisins.cpp",
+  "file": "/mnt/c/Users/malob/Documents/CESI/JeudelaVie/src/Voisins.cpp",
+  "output": "/mnt/c/Users/malob/Documents/CESI/JeudelaVie/build/CMakeFiles/JeudelaVie.dir/src/Voisins.cpp.o"
+},
+{
+  "directory": "/mnt/c/Users/malob/Documents/CESI/JeudelaVie/build",
+  "command": "/usr/bin/g++ -I/mnt/c/Users/malob/Documents/CESI/JeudelaVie/include -g -std=c++17 -o CMakeFiles/JeudelaVie.dir/src/RegleConway.cpp.o -c /mnt/c/Users/malob/Documents/CESI/JeudelaVie/src/RegleConway.cpp",
+  "file": "/mnt/c/Users/malob/Documents/CESI/JeudelaVie/src/RegleConway.cpp",
+  "output": "/mnt/c/Users/malob/Documents/CESI/JeudelaVie/build/CMakeFiles/JeudelaVie.dir/src/RegleConway.cpp.o"
+},
+{
+  "directory": "/mnt/c/Users/malob/Documents/CESI/JeudelaVie/build",
+  "command": "/usr/bin/g++ -I/mnt/c/Users/malob/Documents/CESI/JeudelaVie/include -g -std=c++17 -o CMakeFiles/JeudelaVie.dir/src/JeuDeLaVie.cpp.o -c /mnt/c/Users/malob/Documents/CESI/JeudelaVie/src/JeuDeLaVie.cpp",
+  "file": "/mnt/c/Users/malob/Documents/CESI/JeudelaVie/src/JeuDeLaVie.cpp",
+  "output": "/mnt/c/Users/malob/Documents/CESI/JeudelaVie/build/CMakeFiles/JeudelaVie.dir/src/JeuDeLaVie.cpp.o"
+},
+{
+  "directory": "/mnt/c/Users/malob/Documents/CESI/JeudelaVie/build",
+  "command": "/usr/bin/g++ -I/mnt/c/Users/malob/Documents/CESI/JeudelaVie/include -g -std=c++17 -o CMakeFiles/JeudelaVie.dir/src/Mode.cpp.o -c /mnt/c/Users/malob/Documents/CESI/JeudelaVie/src/Mode.cpp",
+  "file": "/mnt/c/Users/malob/Documents/CESI/JeudelaVie/src/Mode.cpp",
+  "output": "/mnt/c/Users/malob/Documents/CESI/JeudelaVie/build/CMakeFiles/JeudelaVie.dir/src/Mode.cpp.o"
+},
+{
+  "directory": "/mnt/c/Users/malob/Documents/CESI/JeudelaVie/build",
+  "command": "/usr/bin/g++ -I/mnt/c/Users/malob/Documents/CESI/JeudelaVie/include -g -std=c++17 -o CMakeFiles/JeudelaVie.dir/src/Fichier.cpp.o -c /mnt/c/Users/malob/Documents/CESI/JeudelaVie/src/Fichier.cpp",
+  "file": "/mnt/c/Users/malob/Documents/CESI/JeudelaVie/src/Fichier.cpp",
+  "output": "/mnt/c/Users/malob/Documents/CESI/JeudelaVie/build/CMakeFiles/JeudelaVie.dir/src/Fichier.cpp.o"
+},
+{
+  "directory": "/mnt/c/Users/malob/Documents/CESI/JeudelaVie/build",
+  "command": "/usr/bin/g++ -I/mnt/c/Users/malob/Documents/CESI/JeudelaVie/include -g -std=c++17 -o CMakeFiles/JeudelaVie.dir/src/ModeConsole.cpp.o -c /mnt/c/Users/malob/Documents/CESI/JeudelaVie/src/ModeConsole.cpp",
+  "file": "/mnt/c/Users/malob/Documents/CESI/JeudelaVie/src/ModeConsole.cpp",
+  "output": "/mnt/c/Users/malob/Documents/CESI/JeudelaVie/build/CMakeFiles/JeudelaVie.dir/src/ModeConsole.cpp.o"
+}
+]

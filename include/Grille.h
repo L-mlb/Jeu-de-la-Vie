@@ -10,7 +10,7 @@ namespace Grille_Jeu {
             int hauteur;
             std::vector<std::vector<Cellule_Jeu::Cellule>> cellules;
         public:
-            Grille(int largeur, int hauteur);
+            Grille(int hauteur, int largeur);
             int getLargeur() const;
             int getHauteur() const;
             Cellule_Jeu::Cellule& getCellule(Position_Cellule::Position p);

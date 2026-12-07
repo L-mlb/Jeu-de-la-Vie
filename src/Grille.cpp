@@ -3,7 +3,7 @@
 
 
 namespace Grille_Jeu {
-    Grille::Grille(int largeur, int hauteur) : cellules(hauteur, std::vector<Cellule_Jeu::Cellule>(largeur)) { 
+    Grille::Grille(int hauteur, int largeur) : cellules(hauteur, std::vector<Cellule_Jeu::Cellule>(largeur)) { 
         this->largeur = largeur;
         this->hauteur = hauteur;
     }

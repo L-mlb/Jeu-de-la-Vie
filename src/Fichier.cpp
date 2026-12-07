@@ -40,7 +40,7 @@ namespace Mode_Jeu {
             {
                 Position_Cellule::Position p(ligne, colonne);
 
-                fichier << (g.getCellule(p).estVivante()? 1 : 0); // opérateur ternaire de la forme :  condition ? valeur_si_vrai : valeur_si_faux. Equivalent de if(condition){ fichier <<1 }else{fichier<<0 }
+                fichier << (g.getCellule(p).estVivante()? 1 : 0); // opérateur ternaire de la forme :  condition ? valeur_si_vrai : valeur_si_faux. Equivalent de if(condition){ fichier <<1; }else{fichier<<0; }
                 
                 if (colonne < g.getLargeur() - 1)
                 {
