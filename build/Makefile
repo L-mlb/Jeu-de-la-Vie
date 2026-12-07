@@ -225,6 +225,30 @@ src/Grille.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/JeudelaVie.dir/build.make CMakeFiles/JeudelaVie.dir/src/Grille.cpp.s
 .PHONY : src/Grille.cpp.s
 
+src/JeuDeLaVie.o: src/JeuDeLaVie.cpp.o
+.PHONY : src/JeuDeLaVie.o
+
+# target to build an object file
+src/JeuDeLaVie.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/JeudelaVie.dir/build.make CMakeFiles/JeudelaVie.dir/src/JeuDeLaVie.cpp.o
+.PHONY : src/JeuDeLaVie.cpp.o
+
+src/JeuDeLaVie.i: src/JeuDeLaVie.cpp.i
+.PHONY : src/JeuDeLaVie.i
+
+# target to preprocess a source file
+src/JeuDeLaVie.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/JeudelaVie.dir/build.make CMakeFiles/JeudelaVie.dir/src/JeuDeLaVie.cpp.i
+.PHONY : src/JeuDeLaVie.cpp.i
+
+src/JeuDeLaVie.s: src/JeuDeLaVie.cpp.s
+.PHONY : src/JeuDeLaVie.s
+
+# target to generate assembly for a file
+src/JeuDeLaVie.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/JeudelaVie.dir/build.make CMakeFiles/JeudelaVie.dir/src/JeuDeLaVie.cpp.s
+.PHONY : src/JeuDeLaVie.cpp.s
+
 src/Normale.o: src/Normale.cpp.o
 .PHONY : src/Normale.o
 
@@ -272,6 +296,30 @@ src/Position.s: src/Position.cpp.s
 src/Position.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/JeudelaVie.dir/build.make CMakeFiles/JeudelaVie.dir/src/Position.cpp.s
 .PHONY : src/Position.cpp.s
+
+src/RegleConway.o: src/RegleConway.cpp.o
+.PHONY : src/RegleConway.o
+
+# target to build an object file
+src/RegleConway.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/JeudelaVie.dir/build.make CMakeFiles/JeudelaVie.dir/src/RegleConway.cpp.o
+.PHONY : src/RegleConway.cpp.o
+
+src/RegleConway.i: src/RegleConway.cpp.i
+.PHONY : src/RegleConway.i
+
+# target to preprocess a source file
+src/RegleConway.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/JeudelaVie.dir/build.make CMakeFiles/JeudelaVie.dir/src/RegleConway.cpp.i
+.PHONY : src/RegleConway.cpp.i
+
+src/RegleConway.s: src/RegleConway.cpp.s
+.PHONY : src/RegleConway.s
+
+# target to generate assembly for a file
+src/RegleConway.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/JeudelaVie.dir/build.make CMakeFiles/JeudelaVie.dir/src/RegleConway.cpp.s
+.PHONY : src/RegleConway.cpp.s
 
 src/Torique.o: src/Torique.cpp.o
 .PHONY : src/Torique.o
@@ -366,12 +414,18 @@ help:
 	@echo "... src/Grille.o"
 	@echo "... src/Grille.i"
 	@echo "... src/Grille.s"
+	@echo "... src/JeuDeLaVie.o"
+	@echo "... src/JeuDeLaVie.i"
+	@echo "... src/JeuDeLaVie.s"
 	@echo "... src/Normale.o"
 	@echo "... src/Normale.i"
 	@echo "... src/Normale.s"
 	@echo "... src/Position.o"
 	@echo "... src/Position.i"
 	@echo "... src/Position.s"
+	@echo "... src/RegleConway.o"
+	@echo "... src/RegleConway.i"
+	@echo "... src/RegleConway.s"
 	@echo "... src/Torique.o"
 	@echo "... src/Torique.i"
 	@echo "... src/Torique.s"

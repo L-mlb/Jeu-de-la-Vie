@@ -19,6 +19,10 @@ namespace Grille_Jeu {
     const Cellule_Jeu::Cellule& Grille::getCellule(Position_Cellule::Position p) const {
         return cellules[p.getLigne()][p.getColonne()]; // On renvoie cellule[ligne][colonne] 
     }
+
+    Cellule_Jeu::Cellule& Grille::getCellule(Position_Cellule::Position p) {
+        return cellules[p.getLigne()][p.getColonne()]; // On renvoie cellule[ligne][colonne] 
+    }
 }
 
 
