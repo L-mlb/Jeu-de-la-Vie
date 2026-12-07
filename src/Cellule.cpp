@@ -35,7 +35,8 @@ namespace Cellule_Jeu {
         delete etat;
     }
 
-    Cellule::Cellule(const Cellule& autre){
+    // Constructeur de copie : crée une nouvelle cellule en copiant l'état et l'obstacle d'une autre cellule pour éviter les fuites de mémoire
+    Cellule::Cellule(const Cellule& autre){ // l'objet courant est celui qui est en train d'être créé, et l'objet à copier est celui passé en paramètre
         obstacle = autre.obstacle;
 
         if (autre.estVivante())
@@ -48,8 +49,9 @@ namespace Cellule_Jeu {
         }
     }
 
-    Cellule& Cellule::operator=(const Cellule& autre){
-        if (this != &autre) {
+    // Surcharge de l'opérateur d'affectation : copie l'état et l'obstacle d'une autre cellule déjà existante pour éviter les fuites de mémoire
+    Cellule& Cellule::operator=(const Cellule& autre){ // l'objet courant est à gauche de l'opérateur et l'objet à copier est à droite
+        if (this != &autre) { 
             obstacle = autre.obstacle;
 
             delete etat; // Supprimer l'état actuel pour éviter les fuites de mémoire
