@@ -12,6 +12,8 @@ namespace Cellule_Jeu {
             bool estVivante() const;
             void setObstacle(bool obstacle);
             void setVivante(bool vivante);
+            Cellule(const Cellule& autre);
+            Cellule& operator=(const Cellule& autre);
             ~Cellule();
     };
 

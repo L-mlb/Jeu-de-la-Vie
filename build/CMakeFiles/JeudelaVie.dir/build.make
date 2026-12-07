@@ -226,6 +226,34 @@ CMakeFiles/JeudelaVie.dir/src/JeuDeLaVie.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/JeudelaVie.dir/src/JeuDeLaVie.cpp.s"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /mnt/c/Users/malob/Documents/CESI/JeudelaVie/src/JeuDeLaVie.cpp -o CMakeFiles/JeudelaVie.dir/src/JeuDeLaVie.cpp.s
 
+CMakeFiles/JeudelaVie.dir/src/Mode.cpp.o: CMakeFiles/JeudelaVie.dir/flags.make
+CMakeFiles/JeudelaVie.dir/src/Mode.cpp.o: /mnt/c/Users/malob/Documents/CESI/JeudelaVie/src/Mode.cpp
+CMakeFiles/JeudelaVie.dir/src/Mode.cpp.o: CMakeFiles/JeudelaVie.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/mnt/c/Users/malob/Documents/CESI/JeudelaVie/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_12) "Building CXX object CMakeFiles/JeudelaVie.dir/src/Mode.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/JeudelaVie.dir/src/Mode.cpp.o -MF CMakeFiles/JeudelaVie.dir/src/Mode.cpp.o.d -o CMakeFiles/JeudelaVie.dir/src/Mode.cpp.o -c /mnt/c/Users/malob/Documents/CESI/JeudelaVie/src/Mode.cpp
+
+CMakeFiles/JeudelaVie.dir/src/Mode.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/JeudelaVie.dir/src/Mode.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /mnt/c/Users/malob/Documents/CESI/JeudelaVie/src/Mode.cpp > CMakeFiles/JeudelaVie.dir/src/Mode.cpp.i
+
+CMakeFiles/JeudelaVie.dir/src/Mode.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/JeudelaVie.dir/src/Mode.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /mnt/c/Users/malob/Documents/CESI/JeudelaVie/src/Mode.cpp -o CMakeFiles/JeudelaVie.dir/src/Mode.cpp.s
+
+CMakeFiles/JeudelaVie.dir/src/Fichier.cpp.o: CMakeFiles/JeudelaVie.dir/flags.make
+CMakeFiles/JeudelaVie.dir/src/Fichier.cpp.o: /mnt/c/Users/malob/Documents/CESI/JeudelaVie/src/Fichier.cpp
+CMakeFiles/JeudelaVie.dir/src/Fichier.cpp.o: CMakeFiles/JeudelaVie.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/mnt/c/Users/malob/Documents/CESI/JeudelaVie/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_13) "Building CXX object CMakeFiles/JeudelaVie.dir/src/Fichier.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/JeudelaVie.dir/src/Fichier.cpp.o -MF CMakeFiles/JeudelaVie.dir/src/Fichier.cpp.o.d -o CMakeFiles/JeudelaVie.dir/src/Fichier.cpp.o -c /mnt/c/Users/malob/Documents/CESI/JeudelaVie/src/Fichier.cpp
+
+CMakeFiles/JeudelaVie.dir/src/Fichier.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/JeudelaVie.dir/src/Fichier.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /mnt/c/Users/malob/Documents/CESI/JeudelaVie/src/Fichier.cpp > CMakeFiles/JeudelaVie.dir/src/Fichier.cpp.i
+
+CMakeFiles/JeudelaVie.dir/src/Fichier.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/JeudelaVie.dir/src/Fichier.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /mnt/c/Users/malob/Documents/CESI/JeudelaVie/src/Fichier.cpp -o CMakeFiles/JeudelaVie.dir/src/Fichier.cpp.s
+
 # Object files for target JeudelaVie
 JeudelaVie_OBJECTS = \
 "CMakeFiles/JeudelaVie.dir/src/main.cpp.o" \
@@ -238,7 +266,9 @@ JeudelaVie_OBJECTS = \
 "CMakeFiles/JeudelaVie.dir/src/Torique.cpp.o" \
 "CMakeFiles/JeudelaVie.dir/src/Voisins.cpp.o" \
 "CMakeFiles/JeudelaVie.dir/src/RegleConway.cpp.o" \
-"CMakeFiles/JeudelaVie.dir/src/JeuDeLaVie.cpp.o"
+"CMakeFiles/JeudelaVie.dir/src/JeuDeLaVie.cpp.o" \
+"CMakeFiles/JeudelaVie.dir/src/Mode.cpp.o" \
+"CMakeFiles/JeudelaVie.dir/src/Fichier.cpp.o"
 
 # External object files for target JeudelaVie
 JeudelaVie_EXTERNAL_OBJECTS =
@@ -254,10 +284,12 @@ JeudelaVie: CMakeFiles/JeudelaVie.dir/src/Torique.cpp.o
 JeudelaVie: CMakeFiles/JeudelaVie.dir/src/Voisins.cpp.o
 JeudelaVie: CMakeFiles/JeudelaVie.dir/src/RegleConway.cpp.o
 JeudelaVie: CMakeFiles/JeudelaVie.dir/src/JeuDeLaVie.cpp.o
+JeudelaVie: CMakeFiles/JeudelaVie.dir/src/Mode.cpp.o
+JeudelaVie: CMakeFiles/JeudelaVie.dir/src/Fichier.cpp.o
 JeudelaVie: CMakeFiles/JeudelaVie.dir/build.make
 JeudelaVie: CMakeFiles/JeudelaVie.dir/compiler_depend.ts
 JeudelaVie: CMakeFiles/JeudelaVie.dir/link.txt
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/mnt/c/Users/malob/Documents/CESI/JeudelaVie/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_12) "Linking CXX executable JeudelaVie"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/mnt/c/Users/malob/Documents/CESI/JeudelaVie/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_14) "Linking CXX executable JeudelaVie"
 	$(CMAKE_COMMAND) -E cmake_link_script CMakeFiles/JeudelaVie.dir/link.txt --verbose=$(VERBOSE)
 
 # Rule to build all files generated by this target.

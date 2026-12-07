@@ -201,6 +201,30 @@ src/EtatVivant.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/JeudelaVie.dir/build.make CMakeFiles/JeudelaVie.dir/src/EtatVivant.cpp.s
 .PHONY : src/EtatVivant.cpp.s
 
+src/Fichier.o: src/Fichier.cpp.o
+.PHONY : src/Fichier.o
+
+# target to build an object file
+src/Fichier.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/JeudelaVie.dir/build.make CMakeFiles/JeudelaVie.dir/src/Fichier.cpp.o
+.PHONY : src/Fichier.cpp.o
+
+src/Fichier.i: src/Fichier.cpp.i
+.PHONY : src/Fichier.i
+
+# target to preprocess a source file
+src/Fichier.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/JeudelaVie.dir/build.make CMakeFiles/JeudelaVie.dir/src/Fichier.cpp.i
+.PHONY : src/Fichier.cpp.i
+
+src/Fichier.s: src/Fichier.cpp.s
+.PHONY : src/Fichier.s
+
+# target to generate assembly for a file
+src/Fichier.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/JeudelaVie.dir/build.make CMakeFiles/JeudelaVie.dir/src/Fichier.cpp.s
+.PHONY : src/Fichier.cpp.s
+
 src/Grille.o: src/Grille.cpp.o
 .PHONY : src/Grille.o
 
@@ -248,6 +272,30 @@ src/JeuDeLaVie.s: src/JeuDeLaVie.cpp.s
 src/JeuDeLaVie.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/JeudelaVie.dir/build.make CMakeFiles/JeudelaVie.dir/src/JeuDeLaVie.cpp.s
 .PHONY : src/JeuDeLaVie.cpp.s
+
+src/Mode.o: src/Mode.cpp.o
+.PHONY : src/Mode.o
+
+# target to build an object file
+src/Mode.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/JeudelaVie.dir/build.make CMakeFiles/JeudelaVie.dir/src/Mode.cpp.o
+.PHONY : src/Mode.cpp.o
+
+src/Mode.i: src/Mode.cpp.i
+.PHONY : src/Mode.i
+
+# target to preprocess a source file
+src/Mode.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/JeudelaVie.dir/build.make CMakeFiles/JeudelaVie.dir/src/Mode.cpp.i
+.PHONY : src/Mode.cpp.i
+
+src/Mode.s: src/Mode.cpp.s
+.PHONY : src/Mode.s
+
+# target to generate assembly for a file
+src/Mode.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/JeudelaVie.dir/build.make CMakeFiles/JeudelaVie.dir/src/Mode.cpp.s
+.PHONY : src/Mode.cpp.s
 
 src/Normale.o: src/Normale.cpp.o
 .PHONY : src/Normale.o
@@ -411,12 +459,18 @@ help:
 	@echo "... src/EtatVivant.o"
 	@echo "... src/EtatVivant.i"
 	@echo "... src/EtatVivant.s"
+	@echo "... src/Fichier.o"
+	@echo "... src/Fichier.i"
+	@echo "... src/Fichier.s"
 	@echo "... src/Grille.o"
 	@echo "... src/Grille.i"
 	@echo "... src/Grille.s"
 	@echo "... src/JeuDeLaVie.o"
 	@echo "... src/JeuDeLaVie.i"
 	@echo "... src/JeuDeLaVie.s"
+	@echo "... src/Mode.o"
+	@echo "... src/Mode.i"
+	@echo "... src/Mode.s"
 	@echo "... src/Normale.o"
 	@echo "... src/Normale.i"
 	@echo "... src/Normale.s"

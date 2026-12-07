@@ -34,4 +34,32 @@ namespace Cellule_Jeu {
     {
         delete etat;
     }
+
+    Cellule::Cellule(const Cellule& autre){
+        obstacle = autre.obstacle;
+
+        if (autre.estVivante())
+        {
+            etat = new EtatVivant();
+        }
+        else
+        {
+            etat = new EtatMort();
+        }
+    }
+
+    Cellule& Cellule::operator=(const Cellule& autre){
+        if (this != &autre) {
+            obstacle = autre.obstacle;
+
+            delete etat; // Supprimer l'état actuel pour éviter les fuites de mémoire
+
+            if (autre.estVivante()) {
+                etat = new EtatVivant();
+            } else {
+                etat = new EtatMort();
+            }
+        }
+        return *this;
+    }
 }

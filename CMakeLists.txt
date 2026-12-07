@@ -13,6 +13,8 @@ add_executable(JeudelaVie
     src/Voisins.cpp
     src/RegleConway.cpp
     src/JeuDeLaVie.cpp
+    src/Mode.cpp
+    src/Fichier.cpp
 )
 
 target_include_directories(JeudelaVie PRIVATE include)

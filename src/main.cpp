@@ -21,13 +21,9 @@
 #include "Fichier.h"
 
 int main(){
-Grille_Jeu::Grille g(5,5);
+Grille_Jeu::Grille g(3,3);
 
-Regle_Jeu::RegleConway regle;
+Position_Cellule::Position p(1,1);
 
-Grille_Jeu::Normale gestion;
-
-JeuDeLaVie jeu(&regle, &gestion, g);
-
-jeu.evoluer();
+g.getCellule(p).setVivante(true);
 }
