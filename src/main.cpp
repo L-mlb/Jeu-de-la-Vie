@@ -21,11 +21,13 @@
 #include "Fichier.h"
 
 int main(){
-Cellule_Jeu::Cellule cellule;
+Grille_Jeu::Grille g(5,5);
 
-std::cout << cellule.estVivante() << '\n';
+Regle_Jeu::RegleConway regle;
 
-cellule.setVivante(true);
+Grille_Jeu::Normale gestion;
 
-std::cout << cellule.estVivante() << '\n';
+JeuDeLaVie jeu(&regle, &gestion, g);
+
+jeu.evoluer();
 }

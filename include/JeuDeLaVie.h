@@ -15,5 +15,5 @@ class JeuDeLaVie {
     public:
         JeuDeLaVie(Regle_Jeu::Regles* r, Grille_Jeu::GestionGrille* gst, Grille_Jeu::Grille g);
         Grille_Jeu::Grille& getGrille();
-        bool evoluer();
+        void evoluer();
 };
