@@ -15,18 +15,11 @@ namespace Mode_Jeu {
 
     // CONSTRUCTEUR
 
-    ModeGraphique::ModeGraphique(JeuDeLaVie& j, int taille)
-        : Mode(j),
-          tailleCellule(taille),
-          enPause(false),
-          intervalle(0.25f) // vitesse intervalle 
-    {
-        // On impose une taille minimale de 2 pixels
+    ModeGraphique::ModeGraphique(JeuDeLaVie& j,int taille,ModeConsole& console): Mode(j), tailleCellule(taille), modeConsole(console), enPause(false), intervalle(0.25f){
         if (tailleCellule < 2) {
             tailleCellule = 2;
         }
     }
-
 
     // EXECUTION DU MODE GRAPHIQUE
 
@@ -72,6 +65,9 @@ namespace Mode_Jeu {
                     jeu.evoluer();
 
                     generations++;
+
+                    // Sauvegarder la génération actuelle
+                    modeConsole.enregistrerGeneration(generations);
 
                     horloge.restart();
                 }
