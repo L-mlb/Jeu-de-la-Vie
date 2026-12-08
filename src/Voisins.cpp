@@ -1,5 +1,7 @@
 #include "Voisins.h"
 
+// (en grille torique, limiteGrille modifie "voisin" pour le ramener de l'autre côté de la grille)
+
 namespace Position_Cellule {
     int Voisins::nmbVoisinsVivants(const Grille_Jeu::Grille& g, const Position_Cellule::Position& p, Grille_Jeu::GestionGrille& gst) {
         int nmbVoisinsVivants = 0;

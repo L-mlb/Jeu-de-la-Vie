@@ -7,6 +7,8 @@
 namespace Mode_Jeu {
 
     namespace {
+        // Chemin du dossier de sortie (<nom_du_fichier>_out), rempli par le constructeur.
+        // Le namespace anonyme rend cette variable visible uniquement dans ce fichier (elle est partagée par tous les ModeConsole).
         std::string cheminDossierSortie;
     }
 
@@ -16,6 +18,7 @@ namespace Mode_Jeu {
         // Création du dossier de sortie
         std::filesystem::path chemin(fichier);
 
+        // stem() = nom du fichier sans son extension (ex : grille.txt -> grille), d'où le dossier grille_out
         std::string nomDossier = chemin.stem().string() + "_out";
 
         std::filesystem::path dossierSortie =
@@ -50,6 +53,7 @@ namespace Mode_Jeu {
 
         for (int i = 1; i <= iterations; i++) {
 
+            // On calcule la génération i, puis on l'enregistre dans iteration_i.txt
             jeu.evoluer();
 
             enregistrerGeneration(i);

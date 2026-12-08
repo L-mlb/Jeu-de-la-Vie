@@ -4,6 +4,7 @@
 #include "EtatMort.h"
 
 namespace Cellule_Jeu {
+    // Une nouvelle cellule est morte et n'est pas un obstacle
     Cellule::Cellule() {
         etat = new EtatMort();
         obstacle = false;
@@ -13,6 +14,7 @@ namespace Cellule_Jeu {
         return obstacle;
     }
 
+    // La cellule demande à son état s'il est vivant (polymorphisme : EtatVivant ou EtatMort répond)
     bool Cellule::estVivante() const {
         return etat->estVivante();
     }
@@ -21,6 +23,7 @@ namespace Cellule_Jeu {
         this->obstacle = obstacle;
     }
 
+    // On supprime l'ancien état (delete) puis on en crée un nouveau (new) : EtatVivant ou EtatMort selon la valeur demandée
     void Cellule::setVivante(bool vivante) {
         if (vivante==true) {
             delete etat;        
@@ -30,6 +33,7 @@ namespace Cellule_Jeu {
             etat = new EtatMort();
         }
     }
+        // Destructeur : libère la mémoire de l'état, créé avec new
         Cellule::~Cellule()
     {
         delete etat;

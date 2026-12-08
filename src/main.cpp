@@ -3,8 +3,6 @@
 //--> dans ce cas là il faudra changer les includes (en mettant les chemins complets) dans les fichiers.h et .cpp pour que ça compile.
 
 #include <iostream>
-#include <cstdlib>
-#include <ctime>
 
 #include "Position.h"
 #include "Grille.h"
@@ -13,43 +11,31 @@
 #include "Torique.h"
 #include "RegleConway.h"
 #include "JeuDeLaVie.h"
-#include "ModeConsole.h"
+#include "ModeConsole.h" 
 #include "ModeGraphique.h"
+#include "Fichier.h"
 
 int main() {
 
-    // 1. Initialisation du générateur aléatoire
-    std::srand(static_cast<unsigned int>(std::time(nullptr)));
+    // Chargement du fichier initial
+    Mode_Jeu::Fichier fichier;
 
-    // 2. Demande des dimensions de la grille
-    int hauteur;
-    int largeur;
+    std::string cheminGrille;
 
-    std::cout << "Hauteur de la grille : ";
-    std::cin >> hauteur;
+    std::cout << "Chemin du fichier contenant la grille : ";
+    std::cin >> cheminGrille;
 
-    std::cout << "Largeur de la grille : ";
-    std::cin >> largeur;
+    // Chargement de la grille
+    Grille_Jeu::Grille grille = fichier.chargerGrille(cheminGrille);
 
-    if (hauteur <= 0 || largeur <= 0) {
-        std::cerr << "Dimensions invalides." << std::endl;
-        return 1;
-    }
+    // Création de quelques obstacles
+    Position_Cellule::Position p1(2, 4);
+    Position_Cellule::Position p2(5, 7);
+    Position_Cellule::Position p3(7, 12);
 
-    // 3. Création automatique de la grille
-    Grille_Jeu::Grille grille(hauteur, largeur);
-
-    // Initialisation aléatoire des cellules
-    for (int ligne = 0; ligne < hauteur; ligne++) {
-        for (int colonne = 0; colonne < largeur; colonne++) {
-
-            Position_Cellule::Position p(ligne, colonne);
-
-            bool vivante = (std::rand() % 100 < 30);
-
-            grille.getCellule(p).setVivante(vivante);
-        }
-    }
+    grille.getCellule(p1).setObstacle(true);
+    grille.getCellule(p2).setObstacle(true);
+    grille.getCellule(p3).setObstacle(true);
 
     // 4. Création des deux types de gestion
     Grille_Jeu::Normale normale;
@@ -87,7 +73,7 @@ int main() {
     // Le nom sert à identifier le dossier de sauvegarde.
     Mode_Jeu::ModeConsole console(jeu, "grille_automatique.txt");
 
-    Mode_Jeu::ModeGraphique graphique(jeu, 15, console);
+    Mode_Jeu::ModeGraphique graphique(jeu, 25, console);    //le n° est la taille des pixels de la grille
 
     // 9. Lancement de la simulation
     graphique.executer(0);

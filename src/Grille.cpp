@@ -3,6 +3,7 @@
 
 
 namespace Grille_Jeu {
+    // Crée hauteur x largeur cellules, toutes mortes au départ (voir l'explication de la liste d'initialisation en bas du fichier)
     Grille::Grille(int hauteur, int largeur) : cellules(hauteur, std::vector<Cellule_Jeu::Cellule>(largeur)) { 
         this->largeur = largeur;
         this->hauteur = hauteur;

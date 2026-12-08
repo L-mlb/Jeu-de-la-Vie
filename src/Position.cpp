@@ -3,6 +3,7 @@
 #include "Position.h"
 
 namespace Position_Cellule {
+    // "this->" permet de distinguer l'attribut (this->ligne) du paramètre (ligne) qui porte le même nom
     Position::Position(int ligne, int colonne) {
         this->ligne = ligne;
         this->colonne = colonne;

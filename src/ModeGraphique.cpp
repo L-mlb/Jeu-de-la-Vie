@@ -16,6 +16,7 @@ namespace Mode_Jeu {
     // CONSTRUCTEUR
 
     ModeGraphique::ModeGraphique(JeuDeLaVie& j,int taille,ModeConsole& console): Mode(j), tailleCellule(taille), modeConsole(console), enPause(false), intervalle(0.25f){
+        // Taille minimale : on dessine des carrés de (taille - 1) pixels pour laisser un espace entre les cellules
         if (tailleCellule < 2) {
             tailleCellule = 2;
         }
@@ -39,6 +40,7 @@ namespace Mode_Jeu {
         );
 
         fenetre.setFramerateLimit(60);
+        // Une touche maintenue enfoncée ne répète pas l'événement : un appui sur espace = une seule bascule pause / reprise
         fenetre.setKeyRepeatEnabled(false);
 
         sf::Clock horloge;
@@ -108,16 +110,30 @@ namespace Mode_Jeu {
 
                 Position_Cellule::Position p(ligne, colonne);
 
-                // On affiche uniquement les cellules vivantes
-                if (grille.getCellule(p).estVivante()) {
+                // Afficher les obstacles 
+                const Cellule_Jeu::Cellule& c = grille.getCellule(p);
 
-                    cellule.setPosition({
-                        static_cast<float>(colonne * tailleCellule),
-                        static_cast<float>(ligne * tailleCellule)
-                    });
-
-                    fenetre.draw(cellule);
+                // Affichage des obstacles en rouge
+                if (c.estObstacle()) {
+                    cellule.setFillColor(sf::Color::Red);
                 }
+
+                // Affichage des cellules vivantes en noir
+                else if (c.estVivante()) {
+                    cellule.setFillColor(sf::Color::Black);
+                }
+
+                // Les cellules mortes ordinaires ne sont pas dessinées
+                else {
+                    continue;
+                }
+
+                cellule.setPosition({
+                    static_cast<float>(colonne * tailleCellule),
+                    static_cast<float>(ligne * tailleCellule)
+                });
+
+                fenetre.draw(cellule);
             }
         }
 
