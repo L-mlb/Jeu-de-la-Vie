@@ -85,6 +85,12 @@
 },
 {
   "directory": "/mnt/c/Users/malob/Documents/CESI/JeudelaVie/build",
+  "command": "/usr/bin/g++ -I/mnt/c/Users/malob/Documents/CESI/JeudelaVie/include -g -std=c++17 -o CMakeFiles/JeudelaVie.dir/src/ModeGraphique.cpp.o -c /mnt/c/Users/malob/Documents/CESI/JeudelaVie/src/ModeGraphique.cpp",
+  "file": "/mnt/c/Users/malob/Documents/CESI/JeudelaVie/src/ModeGraphique.cpp",
+  "output": "/mnt/c/Users/malob/Documents/CESI/JeudelaVie/build/CMakeFiles/JeudelaVie.dir/src/ModeGraphique.cpp.o"
+},
+{
+  "directory": "/mnt/c/Users/malob/Documents/CESI/JeudelaVie/build",
   "command": "/usr/bin/g++ -I/mnt/c/Users/malob/Documents/CESI/JeudelaVie/include -g -std=c++17 -o CMakeFiles/testJeuDeLaVie.dir/test/testJeuDeLaVie.cpp.o -c /mnt/c/Users/malob/Documents/CESI/JeudelaVie/test/testJeuDeLaVie.cpp",
   "file": "/mnt/c/Users/malob/Documents/CESI/JeudelaVie/test/testJeuDeLaVie.cpp",
   "output": "/mnt/c/Users/malob/Documents/CESI/JeudelaVie/build/CMakeFiles/testJeuDeLaVie.dir/test/testJeuDeLaVie.cpp.o"

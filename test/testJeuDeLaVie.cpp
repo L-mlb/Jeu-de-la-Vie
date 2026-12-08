@@ -5,6 +5,9 @@
 4.Retourner true si elles sont identiques, false sinon.
 */ 
 
+// --> Pour lancer le test : ./build/testJeuDeLaVie
+
+
 
 #include <iostream>
 #include <cassert>
@@ -17,15 +20,11 @@
 
 // Vérifie que la grille obtenue après un certain nombre
 // d'itérations correspond à la grille attendue.
-bool verifierEvolution(
-    Grille_Jeu::Grille grilleInitiale,
-    Grille_Jeu::Grille grilleAttendue,
-    int iterations
-) {
-    Regle_Jeu::RegleConway regles;
-    Grille_Jeu::Normale gestion;
+bool verifierEvolution(Grille_Jeu::Grille grilleInitiale, Grille_Jeu::Grille grilleAttendue, int iterations) {
+    Regle_Jeu::RegleConway r;
+    Grille_Jeu::Normale gst;
 
-    JeuDeLaVie jeu(&regles, &gestion, grilleInitiale);
+    JeuDeLaVie jeu(&r, &gst, grilleInitiale);
 
     // Faire évoluer le jeu
     for (int i = 0; i < iterations; i++) {
@@ -36,8 +35,7 @@ bool verifierEvolution(
     Grille_Jeu::Grille& resultat = jeu.getGrille();
 
     // Vérifier les dimensions
-    if (resultat.getLargeur() != grilleAttendue.getLargeur()
-        || resultat.getHauteur() != grilleAttendue.getHauteur()) {
+    if (resultat.getLargeur() != grilleAttendue.getLargeur() || resultat.getHauteur() != grilleAttendue.getHauteur()) {
         return false;
     }
 
@@ -47,8 +45,7 @@ bool verifierEvolution(
 
             Position_Cellule::Position p(ligne, colonne);
 
-            if (resultat.getCellule(p).estVivante()
-                != grilleAttendue.getCellule(p).estVivante()) {
+            if (resultat.getCellule(p).estVivante() != grilleAttendue.getCellule(p).estVivante()) {
                 return false;
             }
         }

@@ -28,6 +28,7 @@ add_executable(JeudelaVie
     src/Mode.cpp
     src/Fichier.cpp
     src/ModeConsole.cpp
+    src/ModeGraphique.cpp
 )
 
 target_include_directories(JeudelaVie PRIVATE include)
@@ -39,3 +40,8 @@ add_executable(testJeuDeLaVie
 )
 
 target_include_directories(testJeuDeLaVie PRIVATE include)
+
+# Dépendance SFML
+find_package(SFML 3.0.2 REQUIRED COMPONENTS Graphics)
+
+target_link_libraries(JeudelaVie PRIVATE SFML::Graphics)

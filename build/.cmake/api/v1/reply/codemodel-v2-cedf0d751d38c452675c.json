@@ -2,10 +2,39 @@
 	"configurations" : 
 	[
 		{
-			"abstractTargets" : [],
+			"abstractTargets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "SFML::Graphics::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-SFML__Graphics-Debug-de0e32656098bb7623cf.json",
+					"name" : "SFML::Graphics",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "SFML::System::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-SFML__System-Debug-98d885d9a86be2767ace.json",
+					"name" : "SFML::System",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "SFML::Window::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-SFML__Window-Debug-8889dae54a5572c6c718.json",
+					"name" : "SFML::Window",
+					"projectIndex" : 0
+				}
+			],
 			"directories" : 
 			[
 				{
+					"abstractTargetIndexes" : 
+					[
+						0,
+						1,
+						2
+					],
 					"build" : ".",
 					"jsonFile" : "directory-.-Debug-9ad1a58d4644cf6543fa.json",
 					"minimumCMakeVersion" : 
@@ -25,6 +54,12 @@
 			"projects" : 
 			[
 				{
+					"abstractTargetIndexes" : 
+					[
+						0,
+						1,
+						2
+					],
 					"directoryIndexes" : 
 					[
 						0
@@ -42,14 +77,14 @@
 				{
 					"directoryIndex" : 0,
 					"id" : "JeudelaVie::@6890427a1f51a3e7e1df",
-					"jsonFile" : "target-JeudelaVie-Debug-7a89384a1dbd1f42566c.json",
+					"jsonFile" : "target-JeudelaVie-Debug-273bb73d4127f88941df.json",
 					"name" : "JeudelaVie",
 					"projectIndex" : 0
 				},
 				{
 					"directoryIndex" : 0,
 					"id" : "testJeuDeLaVie::@6890427a1f51a3e7e1df",
-					"jsonFile" : "target-testJeuDeLaVie-Debug-dceb3ceca69a41db6054.json",
+					"jsonFile" : "target-testJeuDeLaVie-Debug-ff6220d1e7c53d8855d8.json",
 					"name" : "testJeuDeLaVie",
 					"projectIndex" : 0
 				}
