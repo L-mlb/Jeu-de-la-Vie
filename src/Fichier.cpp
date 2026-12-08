@@ -53,28 +53,38 @@ namespace Mode_Jeu {
 
     void Fichier::enregistrerGrille(Grille_Jeu::Grille& g, std::string chemin) {
 
+        // Ouvrir ou créer le fichier dans lequel la grille sera enregistrée
         std::ofstream fichier(chemin);
 
+        // Vérifier que le fichier a bien été ouvert
         if (!fichier.is_open()) {
             throw std::runtime_error("Impossible de creer le fichier : " + chemin);
         }
 
-        fichier << g.getHauteur() << " " << g.getLargeur() << '\n';
+        // Écrire les dimensions de la grille sur la première ligne :
+        fichier << g.getHauteur() << " " << g.getLargeur() << '\n';// d'abord le nombre de lignes, puis le nombre de colonnes
 
+        // Parcourir toutes les lignes de la grille
         for (int ligne = 0; ligne < g.getHauteur(); ligne++) {
 
+            // Parcourir toutes les colonnes de la ligne actuelle
             for (int colonne = 0; colonne < g.getLargeur(); colonne++) {
 
+                // Créer une position correspondant à la cellule actuelle
                 Position_Cellule::Position p(ligne, colonne);
 
+                // Écrire 1 si la cellule est vivante, sinon écrire 0
                 fichier << (g.getCellule(p).estVivante() ? 1 : 0);
 
+                // Ajouter un espace entre les valeurs,
+                // sauf après la dernière cellule de la ligne
                 if (colonne < g.getLargeur() - 1) {
                     fichier << " ";
                 }
             }
-
+            // Passer à la ligne suivante dans le fichier
             fichier << '\n';
         }
     }
+
 }

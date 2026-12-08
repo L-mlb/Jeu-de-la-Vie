@@ -1,4 +1,5 @@
-/* pour changer la vitesse d'intervalle : 
+/* Esc pour quitter la fenêtre 
+Pour changer la vitesse d'intervalle : 
 flèche haut : accélérer
 flèche bas : ralentir
 espace : pause/reprise
@@ -13,8 +14,7 @@ espace : pause/reprise
 
 namespace Mode_Jeu {
 
-    // CONSTRUCTEUR
-
+    // Constructeur : 
     ModeGraphique::ModeGraphique(JeuDeLaVie& j,int taille,ModeConsole& console): Mode(j), tailleCellule(taille), modeConsole(console), enPause(false), intervalle(0.25f){
         // Taille minimale : on dessine des carrés de (taille - 1) pixels pour laisser un espace entre les cellules
         if (tailleCellule < 2) {
@@ -22,8 +22,7 @@ namespace Mode_Jeu {
         }
     }
 
-    // EXECUTION DU MODE GRAPHIQUE
-
+    // Execution du mode graphique : 
     void ModeGraphique::executer(int iterations) {
 
         // Récupération des dimensions de la grille
@@ -47,8 +46,7 @@ namespace Mode_Jeu {
 
         int generations = 0;
 
-        // Si iterations vaut 0 ou moins, la simulation
-        // continue jusqu'à la fermeture de la fenêtre.
+        // Si iterations vaut 0 ou moins, la simulation continue jusqu'à la fermeture de la fenêtre.
         bool sansLimite = (iterations <= 0);
 
         // Boucle principale
@@ -56,8 +54,7 @@ namespace Mode_Jeu {
 
             gererEvenements();
 
-            // Faire évoluer la grille si la simulation
-            // n'est pas en pause et si le délai est écoulé.
+            // Faire évoluer la grille si la simulation n'est pas en pause et si le délai est écoulé.
             if (fenetre.isOpen()
                 && !enPause
                 && (sansLimite || generations < iterations)) {
@@ -81,8 +78,7 @@ namespace Mode_Jeu {
     }
 
 
-    // AFFICHAGE DE LA GRILLE
-
+    // Affichage de la grille : 
     void ModeGraphique::afficherGrille() {
 
         const Grille_Jeu::Grille& grille = jeu.getGrille();
@@ -141,8 +137,7 @@ namespace Mode_Jeu {
     }
 
 
-    // GESTION DES EVENEMENTS
-
+    // Gestion des événements :
     void ModeGraphique::gererEvenements() {
 
         while (const auto evenement = fenetre.pollEvent()) {

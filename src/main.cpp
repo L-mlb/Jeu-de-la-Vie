@@ -32,10 +32,22 @@ int main() {
     Position_Cellule::Position p1(2, 4);
     Position_Cellule::Position p2(5, 7);
     Position_Cellule::Position p3(7, 12);
+    Position_Cellule::Position p4(19, 11);
+    Position_Cellule::Position p5(8, 14);
+    Position_Cellule::Position p6(19, 4);
+    Position_Cellule::Position p7(11, 17);
+    Position_Cellule::Position p8(1, 22);
+    Position_Cellule::Position p9(15, 12);
 
     grille.getCellule(p1).setObstacle(true);
     grille.getCellule(p2).setObstacle(true);
     grille.getCellule(p3).setObstacle(true);
+    grille.getCellule(p4).setObstacle(true);
+    grille.getCellule(p5).setObstacle(true);
+    grille.getCellule(p6).setObstacle(true);
+    grille.getCellule(p7).setObstacle(true);
+    grille.getCellule(p8).setObstacle(true);
+    grille.getCellule(p9).setObstacle(true);
 
     // 4. Création des deux types de gestion
     Grille_Jeu::Normale normale;
