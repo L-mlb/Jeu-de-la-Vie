@@ -16,7 +16,8 @@
 					"source" : ".",
 					"targetIndexes" : 
 					[
-						0
+						0,
+						1
 					]
 				}
 			],
@@ -31,7 +32,8 @@
 					"name" : "JeudelaVie",
 					"targetIndexes" : 
 					[
-						0
+						0,
+						1
 					]
 				}
 			],
@@ -40,8 +42,15 @@
 				{
 					"directoryIndex" : 0,
 					"id" : "JeudelaVie::@6890427a1f51a3e7e1df",
-					"jsonFile" : "target-JeudelaVie-Debug-b37eeab9559a5ec6eee4.json",
+					"jsonFile" : "target-JeudelaVie-Debug-7a89384a1dbd1f42566c.json",
 					"name" : "JeudelaVie",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "testJeuDeLaVie::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-testJeuDeLaVie-Debug-dceb3ceca69a41db6054.json",
+					"name" : "testJeuDeLaVie",
 					"projectIndex" : 0
 				}
 			]
