@@ -2,7 +2,87 @@ Projet POO portant sur la création d'un jeu de la vie en C++
 
 # Projet POO : Le Jeu de la Vie
 
-## Énoncé
+## Prérequis et installation
+
+### Prérequis
+
+Le projet est prévu pour être compilé sous Linux (Ubuntu ou WSL avec une interface graphique disponible pour le mode graphique).
+
+Les outils et bibliothèques nécessaires sont :
+
+- Un compilateur C++ compatible avec **C++17** (GCC 9 ou supérieur recommandé sous Linux).
+- **CMake 3.10** ou supérieur.
+- **SFML 3.0.2** ou supérieur, avec le module **Graphics**.
+- **Ninja** (facultatif, utilisé comme générateur de compilation dans les commandes ci-dessous ; Make peut aussi être utilisé).
+- **Git** si le projet est récupéré directement depuis GitHub.
+
+> **Attention à la version de SFML :** le fichier `CMakeLists.txt` demande SFML 3.0.2 minimum. Certaines distributions Ubuntu proposent encore SFML 2.x dans leurs dépôts. Cette version est incompatible avec le projet. Avant de compiler, vérifiez la version candidate avec `apt-cache policy libsfml-dev`. Si elle est inférieure à 3.0.2, installez SFML 3.0.2 ou une version 3.x plus récente en suivant la [documentation officielle de SFML](https://www.sfml-dev.org/tutorials/3.0/getting-started/linux/).
+
+### Installation des dépendances (Ubuntu / WSL)
+
+Dans un terminal Ubuntu, installez les outils de compilation :
+
+```bash
+sudo apt update
+sudo apt install build-essential cmake ninja-build git libsfml-dev
+```
+
+Vérifiez ensuite que les outils sont disponibles et que SFML est dans la bonne version :
+
+```bash
+g++ --version
+cmake --version
+ninja --version
+apt-cache policy libsfml-dev
+```
+
+Si Ninja n'est pas installé, il est possible de ne pas l'utiliser : retirez simplement `-G Ninja` de la commande de configuration ci-dessous.
+
+### Récupération et compilation du projet
+
+Récupérez le dépôt puis placez-vous dans son dossier :
+
+```bash
+git clone https://github.com/L-mlb/Jeu-de-la-Vie.git
+cd Jeu-de-la-Vie
+```
+
+Configurez le projet avec CMake, puis compilez les deux exécutables (le jeu et les tests) :
+
+```bash
+cmake -S . -B build -G Ninja
+cmake --build build
+```
+
+Sans Ninja, utilisez plutôt :
+
+```bash
+cmake -S . -B build
+cmake --build build
+```
+
+### Lancement du jeu et des tests
+
+Pour lancer le jeu :
+
+```bash
+./build/JeudelaVie
+```
+
+Lorsque le programme demande le chemin du fichier contenant la grille, entrez par exemple `Grille.txt` si vous exécutez la commande depuis la racine du projet. Choisissez ensuite le type de grille proposé dans le terminal (normale ou torique). Le programme ouvre alors la fenêtre graphique.
+
+Pour lancer les tests unitaires :
+
+```bash
+./build/testJeuDeLaVie
+```
+
+Les générations sauvegardées par le programme sont placées dans le dossier `grille_automatique_out`, créé automatiquement à l'exécution.
+
+
+
+
+## Énoncé du projet
 
 Le jeu de la vie désigne un automate cellulaire proposé par le mathématicien John Conway. Il décrit l’évolution d’une population de cellules sur un intervalle de temps discret.
 
