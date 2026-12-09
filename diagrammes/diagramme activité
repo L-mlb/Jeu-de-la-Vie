@@ -1,1 +1,33 @@
+flowchart TD
+    Start(( )) --> SaisieChemin(["Saisir le chemin du fichier de grille"])
+    SaisieChemin --> Charger(["Fichier : chargerGrille()"])
+    Charger --> Obstacles(["Placer les neuf cellules obstacles (setObstacle)"])
+    Obstacles --> SaisieType(["Choisir le type de grille (1 : Normale, 2 : Torique)"])
+    SaisieType --> QChoix["Choix valide ?"]
+    QChoix --> LChoix{" "}
+    LChoix -->|Non| Fin((( )))
+    LChoix -->|Oui| InitObjets(["Instancier RegleConway, JeuDeLaVie, ModeConsole (grille_automatique_out) et ModeGraphique"])
+    InitObjets --> QMode["Mode exécuté ?"]
+    QMode --> LMode{" "}
 
+    %% Branche Mode Graphique
+    LMode -->|ModeGraphique| OuvrirFenetre(["Ouvrir la fenêtre SFML"])
+    OuvrirFenetre --> QFenetre["Fenêtre ouverte ?"]
+    QFenetre --> LFenetre{" "}
+    LFenetre -->|Non| Fin
+    LFenetre -->|Oui| Evenements(["gererEvenements() : Échap, Espace, Flèches Haut/Bas"])
+    Evenements --> QEvol["Non en pause, itérations restantes et intervalle écoulé ?"]
+    QEvol --> LEvol{" "}
+    LEvol -->|Oui| EvoluerG(["JeuDeLaVie : evoluer()"])
+    EvoluerG --> SauvegardeG(["ModeConsole : enregistrerGeneration()"])
+    SauvegardeG --> Afficher(["afficherGrille()"])
+    LEvol -->|Non| Afficher
+    Afficher --> QFenetre
+
+    %% Branche Mode Console
+    LMode -->|ModeConsole| QIter["Itérations max atteintes ?"]
+    QIter --> LIter{" "}
+    LIter -->|Oui| Fin
+    LIter -->|Non| EvoluerC(["JeuDeLaVie : evoluer()"])
+    EvoluerC --> SauvegardeC(["ModeConsole : enregistrerGeneration()"])
+    SauvegardeC --> QIter
