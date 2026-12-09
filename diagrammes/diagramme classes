@@ -1,1 +1,151 @@
+classDiagram
+    namespace Cellule_Jeu {
+        class Cellule {
+            -etat : EtatCellule*
+            -obstacle : bool
+            +Cellule()
+            +estObstacle() const bool
+            +estVivante() const bool
+            +setObstacle(obstacle : bool) void
+            +setVivante(vivante : bool) void
+            +Cellule(autre : const Cellule&)
+            +operator=(autre : const Cellule&) Cellule&
+            +~Cellule()
+        }
+        class EtatCellule {
+            <<abstract>>
+            +estVivante()* bool
+            +~EtatCellule()
+        }
+        class EtatVivant {
+            +estVivante() bool
+        }
+        class EtatMort {
+            +estVivante() bool
+        }
+    }
 
+    namespace Position_Cellule {
+        class Position {
+            -ligne : int
+            -colonne : int
+            +Position(ligne : int, colonne : int)
+            +getLigne() const int
+            +getColonne() const int
+            +setLigne(ligne : int) void
+            +setColonne(colonne : int) void
+        }
+        class Voisins {
+            +nmbVoisinsVivants(g : const Grille&, p : const Position&, gst : GestionGrille&) int
+        }
+    }
+
+    namespace Grille_Jeu {
+        class Grille {
+            -largeur : int
+            -hauteur : int
+            -cellules : vector~vector~Cellule~~
+            +Grille(hauteur : int, largeur : int)
+            +getLargeur() const int
+            +getHauteur() const int
+            +getCellule(p : Position) Cellule&
+            +getCellule(p : Position) const Cellule&
+        }
+        class GestionGrille {
+            <<abstract>>
+            +limiteGrille(p : Position&, largeur : int, hauteur : int)* bool
+            +~GestionGrille()
+        }
+        class Normale {
+            +limiteGrille(p : Position&, largeur : int, hauteur : int) bool
+        }
+        class Torique {
+            +limiteGrille(p : Position&, largeur : int, hauteur : int) bool
+        }
+    }
+
+    namespace Regle_Jeu {
+        class Regles {
+            <<abstract>>
+            +prochainEtat(vivante : bool, cellules_voisines : int)* bool
+            +~Regles()
+        }
+        class RegleConway {
+            +prochainEtat(vivante : bool, cellules_voisines : int) bool
+        }
+    }
+
+    namespace Mode_Jeu {
+        class Mode {
+            <<abstract>>
+            #jeu : JeuDeLaVie&
+            +Mode(j : JeuDeLaVie&)
+            +executer(i : int)* void
+            +~Mode()
+        }
+        class ModeConsole {
+            -nomFichierEntree : string
+            +ModeConsole(j : JeuDeLaVie&, fichier : string)
+            +executer(i : int) void
+            +enregistrerGeneration(numeroGeneration : int) void
+        }
+        class ModeGraphique {
+            -tailleCellule : int
+            -modeConsole : ModeConsole&
+            -fenetre : sf::RenderWindow
+            -enPause : bool
+            -intervalle : float
+            +ModeGraphique(j : JeuDeLaVie&, taille : int, modeConsole : ModeConsole&)
+            +executer(i : int) void
+            +afficherGrille() void
+            +gererEvenements() void
+        }
+        class Fichier {
+            +chargerGrille(chemin : string) Grille
+            +enregistrerGrille(g : Grille&, chemin : string) void
+        }
+    }
+
+    class JeuDeLaVie {
+        -g : Grille
+        -r : Regles*
+        -gst : GestionGrille*
+        -v : Voisins
+        +JeuDeLaVie(r : Regles*, gst : GestionGrille*, g : Grille)
+        +getGrille() Grille&
+        +evoluer() void
+    }
+
+    %% Relations Cellule_Jeu
+    Cellule *-- EtatCellule
+    EtatCellule <|-- EtatVivant
+    EtatCellule <|-- EtatMort
+
+    %% Relations Position_Cellule
+    Voisins ..> Position
+    Voisins ..> Grille
+    Voisins ..> GestionGrille
+
+    %% Relations Grille_Jeu
+    Grille *-- Cellule
+    Grille ..> Position
+    GestionGrille ..> Position
+    GestionGrille <|-- Normale
+    GestionGrille <|-- Torique
+
+    %% Relations Regle_Jeu
+    Regles <|-- RegleConway
+
+    %% Relations Mode_Jeu
+    Mode <|-- ModeConsole
+    Mode <|-- ModeGraphique
+    Mode --> JeuDeLaVie
+    ModeConsole ..> Fichier
+    ModeGraphique --> ModeConsole
+    Fichier ..> Grille
+
+    %% Relations JeuDeLaVie
+    JeuDeLaVie *-- Grille
+    JeuDeLaVie *-- Voisins
+    JeuDeLaVie o-- Regles
+    JeuDeLaVie o-- GestionGrille
