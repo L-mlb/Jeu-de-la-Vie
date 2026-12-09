@@ -1,1 +1,92 @@
+// diagramme normal
 
+flowchart TD
+    Start(( )) --> SaisieChemin(["Saisir le chemin du fichier de grille"])
+    SaisieChemin --> Charger(["Fichier : chargerGrille()"])
+    Charger --> Obstacles(["Placer les neuf cellules obstacles (setObstacle)"])
+    Obstacles --> SaisieType(["Choisir le type de grille (1 : Normale, 2 : Torique)"])
+    SaisieType --> QChoix["Choix valide ?"]
+    QChoix --> LChoix{" "}
+    LChoix -->|Non| Fin((( )))
+    LChoix -->|Oui| InitObjets(["Instancier RegleConway, JeuDeLaVie, ModeConsole (grille_automatique_out) et ModeGraphique"])
+    InitObjets --> QMode["Mode exécuté ?"]
+    QMode --> LMode{" "}
+
+    %% Branche Mode Graphique
+    LMode -->|ModeGraphique| OuvrirFenetre(["Ouvrir la fenêtre SFML"])
+    OuvrirFenetre --> QFenetre["Fenêtre ouverte ?"]
+    QFenetre --> LFenetre{" "}
+    LFenetre -->|Non| Fin
+    LFenetre -->|Oui| Evenements(["gererEvenements() : Échap, Espace, Flèches Haut/Bas"])
+    Evenements --> QEvol["Non en pause, itérations restantes et intervalle écoulé ?"]
+    QEvol --> LEvol{" "}
+    LEvol -->|Oui| EvoluerG(["JeuDeLaVie : evoluer()"])
+    EvoluerG --> SauvegardeG(["ModeConsole : enregistrerGeneration()"])
+    SauvegardeG --> Afficher(["afficherGrille()"])
+    LEvol -->|Non| Afficher
+    Afficher --> QFenetre
+
+    %% Branche Mode Console
+    LMode -->|ModeConsole| QIter["Itérations max atteintes ?"]
+    QIter --> LIter{" "}
+    LIter -->|Oui| Fin
+    LIter -->|Non| EvoluerC(["JeuDeLaVie : evoluer()"])
+    EvoluerC --> SauvegardeC(["ModeConsole : enregistrerGeneration()"])
+    SauvegardeC --> QIter
+
+
+
+
+
+
+// diagramme torique
+
+sequenceDiagram
+    participant MG as ModeGraphique
+    participant J as JeuDeLaVie
+    participant G as Grille
+    participant C as Cellule
+    participant V as Voisins
+    participant T as Torique
+    participant R as RegleConway
+    participant MC as ModeConsole
+    participant F as Fichier
+
+    MG->>J: evoluer()
+
+    loop Pour chaque (ligne, colonne) de la grille
+        J->>G: getCellule(p)
+        G-->>J: cellule
+        J->>C: estObstacle()
+        C-->>J: bool
+
+        alt Si cellule est un obstacle
+            J->>C: estVivante()
+            C-->>J: état conservé dans nouveauxEtats
+        else Cellule normale
+            J->>V: nmbVoisinsVivants(g, p, *gst)
+            loop Pour les 8 positions voisines
+                V->>T: limiteGrille(voisin, largeur, hauteur)
+                T-->>V: true (coordonnées repliées)
+                V->>G: getCellule(voisin)
+                G-->>V: celluleVoisine
+                V->>C: estVivante()
+                C-->>V: bool
+            end
+            V-->>J: nmbVoisins
+
+            J->>C: estVivante()
+            C-->>J: vivante
+            J->>R: prochainEtat(vivante, nmbVoisins)
+            R-->>J: nouvelEtat (stocké dans nouveauxEtats)
+        end
+    end
+
+    loop Pour chaque (ligne, colonne) de la grille
+        J->>G: getCellule(p)
+        G-->>J: cellule
+        J->>C: setVivante(nouveauxEtats[ligne][colonne])
+    end
+
+    MG->>MC: enregistrerGeneration(generations)
+    MC->>F: enregistrerGrille(grille, cheminFichier)
